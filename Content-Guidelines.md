@@ -1,3 +1,14 @@
+# Liminal Platform Overview
+
+Liminal is a consumer platform for...
+
+Experiences are available to users of the platform by first entering the appropriate category arena, then selecting a specific experience from within that category. (ie Calm -> Ripple Effect)
+
+Each experience submitted to the Liminal platform will be reviewed after submission.
+
+# What We're Looking For
+In addition to the information in our psychology documentation (link), here are some additional Guidelines for creating quality content for the Liminal platform.
+
 ## Concept
 * Have a look at what experiences are currently on the Platform and try to think of an original idea that isn’t too similar to what currently exists.
 * Concepts should tie together both the psychological aim of the experience (ie: Calming) with the design in a way that is satisfying for the end user.
