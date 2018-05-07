@@ -15,3 +15,16 @@
 * VR sickness - designs should ensure that the great majority of users will not feel dizzy, nauseous, or show other signs of VR sickness.
 * Animation can be a powerful tool for controlling mood and emotion, even with quite simple assets
 
+## Interaction
+* Use controllers - there are more possibilities if your experience is interactive
+* Interaction will help to ensure the player remains engaged
+* Will the user easily understand how they are meant to interact with the experience?
+* It’s best to design with controls that are simple and intuitive as possible
+* The user should never feel like they don’t understand what they are supposed to do or that something is broken in the experience.
+* If there may be confusion, rethink your interaction paradigm and see if you can make it more simple and straightforward.
+* It’s also wise to include safeguard measures. For instance, in Liminal’s Splat! experience, if the user doesn’t activate the main sequence by looking at one of the floating paint blobs, text will appear after several seconds to help direct the user’s actions.
+* Include visual and auditory responsive elements that help the user understand when they have activated something and generally provide feedback to their actions.
+* Interactions that use the unique capabilities of VR, in particular 3D depth and space, are usually more interesting and satisfying.
+* With current technology, mobile VR controllers cannot track position and only work with rotation. Therefore, interactions that involve pointing and directing motion by aim work better than those than require specific location.
+* Consider what would happen if your user does not have access to a controller, would they still be able to use the project, or is it possible to have an option for modified use without controller?
+
