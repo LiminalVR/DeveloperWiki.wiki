@@ -1,7 +1,17 @@
-# Concept
-* Have a look at what experiences are currently on the Platform. 
-* Try and think of an original idea that isn’t too similar to what currently exists.
+## Concept
+* Have a look at what experiences are currently on the Platform and try to think of an original idea that isn’t too similar to what currently exists.
 * Concepts should tie together both the psychological aim of the experience (ie: Calming) with the design in a way that is satisfying for the end user.
 * Remember that many of the users of Liminal apps will not necessarily be game enthusiasts, so the idea should appeal to a wide audience.
 * Length should be three to ten minutes long.
 * Consider the replayability of your experience if you are hoping to get a lot of users returning.
+
+## Design
+* Is the design supported by the research from our psych docs?
+* Is there a consistent approach to the aesthetics of the experience and the world that you are creating within? For instance, unless there is a clearly user-motivated reason why, art styles should not be clashing in different areas or moments of the experience. As well, elements such as sound and interface should have a consistent implementation.
+* Good use of VR space - both in terms of depth and 360 environment. 
+* It's possible to have a quality experience where the user spends most of their timing looking between 90 and 180 degrees. However, there should be good 3D design that helps direct the user’s gaze to the area that’s relevant. In this case the other space in the 360 environment should support the main focus of the design.
+* Liminal does all it can to encourage users to wear headphones while within the platform, however it can’t be guaranteed that they will always be able to hear well do to factors such as environment noise, headphone quality, etc. Therefore, ensure that your essential elements in your project rely on more than just sound to be successful.
+* In VR humans establish their relationship with their physical location by unconsciously determining a frame of reference that acts as a stable reference to all other content around them. For instance a cockpit surrounding the user may effectively act as a frame of reference in a flight simulator. This has more to do with what the person identifies as most important to their personal stability in the spatial environment than what is the largest scale phenomenon surrounding them, though they can often be one and the same.
+* VR sickness - designs should ensure that the great majority of users will not feel dizzy, nauseous, or show other signs of VR sickness.
+* Animation can be a powerful tool for controlling mood and emotion, even with quite simple assets
+
