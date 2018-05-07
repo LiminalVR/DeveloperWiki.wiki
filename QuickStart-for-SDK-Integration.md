@@ -7,7 +7,7 @@ Open Unity and create a new project
 
 ### Step 2: Setting up your project settings for android development
 _(Chances are this will be removed)_
-Open build settings and do the follow:
+<br></br> Open build settings and do the follow:
 
 1. Select Android and ensure that you have the android build module installed
 2. Switch to android platform by clicking switch platform 
