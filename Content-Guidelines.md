@@ -2,9 +2,9 @@
 
 Liminal is a consumer platform for...
 
-Experiences are available to users of the platform by first entering the appropriate category arena, then selecting a specific experience from within that category. (ie Calm -> Ripple Effect)
+Experiences are available to users of the platform by first entering the appropriate category arena, then selecting a specific experience from within that category. (ie Calm -> Ripple Effect)...
 
-Each experience submitted to the Liminal platform will be reviewed after submission.
+Each experience submitted to the Liminal platform will be reviewed after submission....
 
 # What We're Looking For
 In addition to the information in our psychology documentation (link), here are some additional Guidelines for creating quality content for the Liminal platform.
