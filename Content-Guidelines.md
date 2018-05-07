@@ -1,9 +1,11 @@
-# Liminal Platform Overview
+# Liminal Content Overview
 
+## Liminal Platform
 Liminal is a consumer platform for...
 
 Experiences are available to users of the platform by first entering the appropriate category arena, then selecting a specific experience from within that category. (ie Calm -> Ripple Effect)...
 
+## Creating and submitting experiences
 Each experience submitted to the Liminal platform will be reviewed after submission....
 
 # What We're Looking For
