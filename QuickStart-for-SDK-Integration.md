@@ -2,11 +2,10 @@ The Liminal Platform run applications using a file type called limapp. Importing
 
 ### Step 1: Create a new project
 Open Unity and create a new project. 
-> [Insert new project image]
+
+<img src="https://github.com/LiminalVR/DeveloperWiki/blob/master/quickstart/Images/new_project.jpg" height="300"/>
 
 ### Step 2: Setting up your project settings for android development
-_(Chances are this will be removed)_
-<br></br> 
 
 **Open Build Settings and do the following:**
 > 1. Select Android and ensure that you have the android build module installed.
@@ -15,12 +14,15 @@ _(Chances are this will be removed)_
 **Open Player Settings and do the following:**
 > 1. Enable Virtual Reality supported.
 > 2. Under Virtual Reality SDKs add Oculus & Daydream.
+<img src="https://github.com/LiminalVR/DeveloperWiki/blob/master/quickstart/Images/vrsdk.png" height="80"/>
 
 **Important:** Make sure Oculus SDK is on top of DayDream as Unity decide which SDK to use based on the order.
 
 **Inside Player Settings under Other Settings:**
 > 1. Set the package name to anything other than default, for example: com.liminal.sdkexample.
 > 2. Set the minimum api level to Android 7.0 (‘Nougat’) (Or the latest one)
+<img src="https://github.com/LiminalVR/DeveloperWiki/blob/master/quickstart/Images/package_name.png" height="80"/>
+
 
 ### Step 3: Importing the SDK
 
@@ -31,7 +33,7 @@ Before you import the SDK, inspect your project and see if you have the follow S
 If you have any of the SDKs above, close Unity and delete them from your project via explorer. You must close Unity otherwise the SDKs will regenerate. Liminal SDK will contain OVR & GVR SDKs.
 
 [Download Liminal SDK](www.liminalvr.com) 
-<br> </br>
+<br> 
 
 Choose menu Assets->Import Package->Custom Package and locate the package or drag and drop the package into your project.
 > * Open liminalapp.json from Liminal/liminalapp.json
@@ -44,6 +46,8 @@ This process will set your scene as the main scene, reconfigure your camera and 
 
 	Liminal > Setup App Scene
 
+<img src="https://github.com/LiminalVR/DeveloperWiki/blob/master/quickstart/Images/setup_app_scene.png" height="80"/>
+
 **Important:** The eye is now the gameobject "CenterEye" under the gameobject "Head". Remember to modify your components and scripts to reference the correct eye and head.
 
 ### Step 5: Building the Limapp
@@ -55,12 +59,18 @@ This process will set your scene as the main scene, reconfigure your camera and 
 
 	Liminal > Build > Build App (Android)
 
+<img src="https://github.com/LiminalVR/DeveloperWiki/blob/master/quickstart/Images/build_app_android.png" height="80"/>
+
+
 **Standalone Limapp:**
 <br>
 
 > 1. Switch to the standalone platform through the build settings
-> 2. from the menu, run:
+> 2. From the menu, run:
 
 	Liminal > Build > Build App (Current Platform)
+
+<img src="https://github.com/LiminalVR/DeveloperWiki/blob/master/quickstart/Images/build_app_standalone.png" height="80"/>
+
 
 **Important:** Check the console log to confirm that the limapp build process was successful.
