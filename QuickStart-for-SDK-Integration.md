@@ -1,4 +1,3 @@
-# QuickStart for SDK Integration
 The Liminal Platform run applications using a file type called limapp. Importing the Liminal SDK will allow you export your project as a limapp.
 
 ### Step 1: Create a new project
