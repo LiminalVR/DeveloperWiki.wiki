@@ -1,5 +1,3 @@
-# Liminal Content Overview
-
 ## Liminal Platform
 Liminal is a consumer platform for...
 
