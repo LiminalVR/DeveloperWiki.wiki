@@ -23,7 +23,7 @@ Open Unity and create a new project.
 > 2. Set the minimum api level to Android 7.0 (‘Nougat’) (Or the latest one)
 <img src="https://github.com/LiminalVR/DeveloperWiki/blob/master/quickstart/Images/package_name.png" height="80"/>
 
-
+<a name="importsdk"></a>
 ### Step 3: Importing the SDK
 
 Before you import the SDK, inspect your project and see if you have the follow SDKs: 
@@ -32,12 +32,10 @@ Before you import the SDK, inspect your project and see if you have the follow S
 
 If you have any of the SDKs above, close Unity and delete them from your project via explorer. You must close Unity otherwise the SDKs will regenerate. Liminal SDK will contain OVR & GVR SDKs.
 
-[Download Liminal SDK](www.liminalvr.com) 
-<br> 
-
 Choose menu Assets->Import Package->Custom Package and locate the package or drag and drop the package into your project.
 > * Open liminalapp.json from Liminal/liminalapp.json
-> * Fill out the id and version field. If you do not have an id, please contact us at *********@liminalvr.com.  
+> * Fill out the id and version field with your assigned id. 
+<img src="https://github.com/LiminalVR/DeveloperWiki/blob/master/quickstart/Images/liminalapp.png" height="80"/>
 
 ### Step 4: Setup Application Scene
 This process will set your scene as the main scene, reconfigure your camera and create an avatar for the player. 
@@ -50,6 +48,7 @@ This process will set your scene as the main scene, reconfigure your camera and 
 
 **Important:** The eye is now the gameobject "CenterEye" under the gameobject "Head". Remember to modify your components and scripts to reference the correct eye and head.
 
+<a name="buildlimapp"></a>
 ### Step 5: Building the Limapp
 
 **Android Limapp:**
