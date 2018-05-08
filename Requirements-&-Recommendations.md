@@ -1,0 +1,33 @@
+# Avoid / Do Not Use
+Does not support
+Curvy
+Postprocessing
+
+# [Serializable] Classes
+These classes need to have a constructor without an argument if they use constructors.
+Data may be lost during instantiation if the object is not in the scene.
+Serializable classes that reference a scriptable object need the scriptable object to have [PreferBinarySerialize] attribute
+
+# Static Variables
+These will be initialised the first time the experience is loaded, but not necessarily before each time it is run. If the experience depends on static variables, ensure these are correctly initialized, for example from a listener for the ExperienceApp.Initialize event
+
+## Ownership Rights
+You must own the rights to all the content within your submitted app or they must comply with the conditions of the original content owner.
+
+Some things to consider. Are you using…
+* Copyrighted music
+* Logos or direct references to brands
+* 3D models and assets must comply with re-use for commercial purpose
+
+## Minimum FPS
+* Must be >60fps on all supported devices
+
+## Optimization
+**Everything You Need to Know to Develop for Oculus Go** _by Oculus_ (20th April 2018)
+https://developer.oculus.com/blog/everything-you-need-to-know-to-develop-for-oculus-go/
+
+**Squeezing Performance out of your Unity Gear VR Game** _by Oculus_ (12th May 2015))
+https://developer.oculus.com/blog/squeezing-performance-out-of-your-unity-gear-vr-game/
+
+**Unity: Android Optimisation Guide** _by IronEqual_ (18th August 2017)
+https://medium.com/ironequal/android-optimization-with-unity-3504b34f00b0
