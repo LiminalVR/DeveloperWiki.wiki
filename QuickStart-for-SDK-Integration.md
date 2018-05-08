@@ -66,17 +66,15 @@ This process will set your scene as the target scene, reconfigure your camera an
 ### Step 5: Building the Limapp
 This process will generate a .limapp file of your scene.
 
+**Important:** Open the console log before building your experience. The build process can take a while, so be patient. Once complete, the log will display that the limapp build process was successful.
+
 **Android Limapp:**
-<br>
 
 > 1. From the menu, run:
 
 	Liminal > Build > Build App (Android)
 
 **Standalone Limapp:**
-<br>
-
-**Important:** Open the console log before building your experience. The build process can take a while, so be patient. Once complete, the log will display that the limapp build process was successful.
 
 > 1. Switch to the standalone platform through the build settings
 > 2. From the menu, run:
