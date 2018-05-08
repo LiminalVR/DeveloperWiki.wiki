@@ -2,16 +2,16 @@
 
 ## Avoid / Do Not Use
 ### Limapps do not support
-* Curvy
-* Postprocessing
+* `Curvy`
+* `Postprocessing`
 
 ### [Serializable] Classes
 * These classes need to have a constructor without an argument if they use constructors.
 * Data may be lost during instantiation if the object is not in the scene.
-* Serializable classes that reference a scriptable object need the scriptable object to have [PreferBinarySerialize] attribute
+* Serializable classes that reference a scriptable object need the scriptable object to have `[PreferBinarySerialize]` attribute
 
 ### Static Variables
-* These will be initialised the first time the experience is loaded, but not necessarily before each time it is run. If the experience depends on static variables, ensure these are correctly initialized, for example from a listener for the ExperienceApp.Initialize event
+* These will be initialised the first time the experience is loaded, but not necessarily before each time it is run. If the experience depends on static variables, ensure these are correctly initialized, for example from a listener for the `ExperienceApp.Initialize` event
 
 ## Ownership Rights
 You must own the rights to all the content within your submitted app or they must comply with the conditions of the original content owner.
