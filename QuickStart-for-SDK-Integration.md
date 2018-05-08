@@ -1,4 +1,4 @@
-The Liminal Platform run applications using a file type called limapp. Importing the Liminal SDK will allow you export your project as a limapp.
+The Liminal Platform runs applications using a file type called limapp. Importing the Liminal SDK will allow you export your project as a limapp.
 
 ### Step 1: Create a new project
 Open Unity and create a new project. 
@@ -10,8 +10,8 @@ Apply the following settings:
 
 **Build Settings**
 > 1. Files > Build Settings (Ctrl+Shift+B)
-> 2. Select Android and ensure that you have the android build module installed.
-> 3. Switch to android platform by clicking switch platform.
+> 2. Select Android and ensure that you have the Android build module installed.
+> 3. Switch to the Android build platform.
 
 **Player Settings**
 > 1. Build Settings > Player Settings
@@ -19,7 +19,7 @@ Apply the following settings:
 > 3. Under Virtual Reality SDKs add Oculus & Daydream.
 <img src="https://github.com/LiminalVR/DeveloperWiki/blob/master/quickstart/images/vrsdk.png" height="80"/>
 
-**Important:** Make sure Oculus SDK is on top of DayDream as Unity decide which SDK to use based on the order.
+**Important:** Make sure Oculus SDK is above DayDream on the list, as Unity selects which SDK to use based on the order.
 
 **Inside Player Settings under Other Settings:**
 > 1. Set the package name to anything other than default, for example: com.liminal.sdkexample.
@@ -29,16 +29,16 @@ Apply the following settings:
 <a name="importsdk"></a>
 ### Step 3: Importing the SDK
 
-Before you import the SDK, inspect your project and see if you have the following SDKs: 
+Before importing the SDK, check if the following SDKs are in your project: 
 > * OVR (Oculus).
 > * GVR (Google).
 
 If you have any of the SDKs above: 
 > 1. Close Unity
-> 2. Delete the SDKs from your project via explorer. 
-> 3. Open Unity again
+> 2. Delete the SDKs from your project via your file browser. 
+> 3. Re-open Unity
 
-**Important:** You must close Unity otherwise the SDKs will regenerate. Liminal SDK will contain OVR & GVR SDKs.
+**Important:** You must close Unity, otherwise the SDKs will auto-generate again. (The Liminal SDK contains the OVR & GVR SDKs.)
 
 It is now safe to import the SDK. From the menu, run: 
 
@@ -51,14 +51,16 @@ Enter your application ID:
 <img src="https://github.com/LiminalVR/DeveloperWiki/blob/master/quickstart/images/liminalapp.png" height="80"/>
 
 ### Step 4: Setup Application Scene
-This process will set your scene as the target scene, reconfigure your camera and create an avatar for the player. Please note that the SDK only support 1 unity scene. 
+This process will set your scene as the target scene, reconfigure your camera and create an avatar for the player. 
 
-> 1. Open or create the desired scene and make sure it is saved.
+**Important:** The SDK can only support one (1) Unity scene. 
+
+> 1. Open or create the desired scene and ensure it is saved.
 > 2. From the menu, run: 
 
 	Liminal > Setup App Scene
 
-**Important:** The eye is now the gameobject "CenterEye" under the gameobject "Head". Remember to modify your components and scripts to reference the correct eye and head.
+**Important:** The main camera is now the gameobject "CenterEye" located under the gameobject "Head". Remember to modify your components and scripts to reference the correct eye and head.
 
 <a name="buildlimapp"></a>
 ### Step 5: Building the Limapp
@@ -74,9 +76,9 @@ This process will generate a .limapp file of your scene.
 **Standalone Limapp:**
 <br>
 
+**Important:** Open the console log before building your experience. The build process can take a while, so be patient. Once complete, the log will display that the limapp build process was successful.
+
 > 1. Switch to the standalone platform through the build settings
 > 2. From the menu, run:
 
 	Liminal > Build > Build App (Current Platform)
-
-**Important:** Check the console log to confirm that the limapp build process was successful.
