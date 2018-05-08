@@ -1,28 +1,30 @@
 # Requirements
 
 ## Avoid / Do Not Use
-* Does not support
+### Limapps do not support
 * Curvy
 * Postprocessing
 
-## [Serializable] Classes
+### [Serializable] Classes
 * These classes need to have a constructor without an argument if they use constructors.
 * Data may be lost during instantiation if the object is not in the scene.
 * Serializable classes that reference a scriptable object need the scriptable object to have [PreferBinarySerialize] attribute
 
-## Static Variables
+### Static Variables
 * These will be initialised the first time the experience is loaded, but not necessarily before each time it is run. If the experience depends on static variables, ensure these are correctly initialized, for example from a listener for the ExperienceApp.Initialize event
 
 ## Ownership Rights
 You must own the rights to all the content within your submitted app or they must comply with the conditions of the original content owner.
 
-Some things to consider. Are you using…
+### Some things to consider. Are you using…
 * Copyrighted music
 * Logos or direct references to brands
 * 3D models and assets must comply with re-use for commercial purpose
 
-## Minimum FPS
+### Minimum FPS
 * Must be >60fps on all supported devices
+
+# Recommendations
 
 ## Optimization
 **Everything You Need to Know to Develop for Oculus Go** _by Oculus_ (20th April 2018)
