@@ -19,13 +19,13 @@
   * If you've already have it set up, it will just pick it and won't mess up your scene set up, but make sure you create a backup the first time! There is a chance it may re-organise your scene structure.
 
 
-AssemblyResolutionException: Failed to resolve assembly: 'UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null'
-This basically means it did not add UnityEngine.dll
-Most likely it is caused by a method with a self-defining parameter that uses UnityEngine at runtime to generate itself. 
-Such as:
-void Method(Space space = Space.Self);
-However, you can use
-void Method(Space space);
+* AssemblyResolutionException: Failed to resolve assembly: 'UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null'
+  * This basically means it did not add UnityEngine.dll
+  * Most likely it is caused by a method with a self-defining parameter that uses UnityEngine at runtime to generate itself. 
+    * Such as:
+      * void Method(Space space = Space.Self);
+    * However, you can use
+      * void Method(Space space);
 
 
 ReflectionTypeLoadException: The classes in the module cannot be loaded:
