@@ -37,4 +37,4 @@
   * What happens is that, all objects are turned off at the start of the scene so when `FindObjectOfType` gets called, anything that has yet to be turned on will be not be added even though it should be on.
 
 * Instantiation with nulls
-  * If your object has any serializable classes on the instantiated object, a quick fix may be to reference it from the scene instead of project. This seems to fix null issues.
+  * If your object has any `serializable` classes on the instantiated object, a quick fix may be to reference it from the scene instead of project. This seems to fix `null` issues.
