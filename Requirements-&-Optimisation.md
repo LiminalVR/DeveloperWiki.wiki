@@ -1,8 +1,13 @@
 # Requirements
 
 ## Avoid / Do Not Use
+### Programming Language
+* _Liminal SDK_ is intended for use with C# scripts. Scripts written in UnityScript/JavaScript and Boo are not supported.
+
 ### Unsupported Plugins
-The following plugins are known to be incompatible with Liminal:
+Plugins can be used as normal, but imported scripts must comply with these requirements. When choosing whether to use a plugin, review its code carefully.
+
+The following plugins are known to be incompatible:
 * `Curvy`
 * `Postprocessing`
 
