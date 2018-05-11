@@ -45,7 +45,7 @@ It is now safe to import the Liminal SDK. From the menu, select:
 	Assets > Import Package > Custom Package
 
 Enter your Application ID:
-> 1. If you have not received an Application Id, contact Liminal
+> 1. If you have not received an Application Id, [contact Liminal](https://github.com/LiminalVR/DeveloperWiki/wiki/Contact-&-Support)
 > 2. Open `Liminal/liminalapp.json/liminalapp.json`
 > 3. Fill out the id and version field with your assigned id.
 
