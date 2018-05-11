@@ -1,7 +1,7 @@
 # Requirements
 
 ## Supported Unity Version
-* The only currently supported version of Unity is 2017.2.0p4
+* The only version of Unity we currently support is 2017.2.0p4
 
 ## Avoid / Do Not Use
 ### Programming Language
