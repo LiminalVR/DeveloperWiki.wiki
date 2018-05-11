@@ -40,7 +40,7 @@ If you have any of the SDKs above:
 
 **Important:** You must close Unity, otherwise the SDKs will auto-generate again. (The Liminal SDK contains the OVR & GVR SDKs.)
 
-It is now safe to import the Liminal SDK. From the menu, run: 
+It is now safe to import the Liminal SDK. From the menu, select: 
 
 	Assets > Import Package > Custom Package
 
@@ -57,7 +57,7 @@ This process will set your scene as the target scene, reconfigure your camera an
 **Important:** The Liminal SDK can only support one (1) Unity scene. 
 
 > 1. Open or create the desired scene and ensure it is saved.
-> 2. From the menu, run: 
+> 2. From the menu, select: 
 
 	Liminal > Setup App Scene
 
@@ -71,13 +71,13 @@ This process will generate a .limapp file of your scene.
 
 **Android Limapp:**
 
-> 1. From the menu, run:
+> 1. From the menu, select:
 
 	Liminal > Build > Build App (Android)
 
 **Standalone Limapp:**
 
 > 1. Switch to the standalone platform through the build settings
-> 2. From the menu, run:
+> 2. From the menu, select:
 
 	Liminal > Build > Build App (Current Platform)
