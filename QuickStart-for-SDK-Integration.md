@@ -1,4 +1,4 @@
-The Liminal Platform runs applications using a file type called limapp. Importing the Liminal SDK will allow you export your project as a limapp.
+The Liminal Platform runs experiences that are packaged using a custom file format called _.limapp_. Importing the Liminal SDK will allow you export your project as a limapp.
 
 ### Step 1: Create a new project
 Open Unity and create a new project. 
@@ -27,33 +27,34 @@ Apply the following settings:
 <img src="https://github.com/LiminalVR/DeveloperWiki/blob/master/quickstart/images/package_name.png" height="80"/>
 
 <a name="importsdk"></a>
-### Step 3: Importing the SDK
+### Step 3: Importing the Liminal SDK
 
-Before importing the SDK, check if the following SDKs are in your project: 
-> * OVR (Oculus).
-> * GVR (Google).
+Before importing the Liminal SDK, check if the following SDKs are in your project: 
+> * OVR (Oculus)
+> * GVR (Google VR)
 
 If you have any of the SDKs above: 
 > 1. Close Unity
-> 2. Delete the SDKs from your project via your file browser. 
+> 2. Delete the SDK files from your project via your file browser. 
 > 3. Re-open Unity
 
 **Important:** You must close Unity, otherwise the SDKs will auto-generate again. (The Liminal SDK contains the OVR & GVR SDKs.)
 
-It is now safe to import the SDK. From the menu, run: 
+It is now safe to import the Liminal SDK. From the menu, run: 
 
 	Assets > Import Package > Custom Package
 
-Enter your application ID:
-> 1. Open liminalapp.json from Liminal/liminalapp.json
-> 2. Fill out the id and version field with your assigned id. 
+Enter your Application ID:
+> 1. If you have not received an Application Id, contact Liminal
+> 2. Open `Liminal/liminalapp.json/liminalapp.json`
+> 3. Fill out the id and version field with your assigned id.
 
 <img src="https://github.com/LiminalVR/DeveloperWiki/blob/master/quickstart/images/liminalapp.png" height="80"/>
 
 ### Step 4: Setup Application Scene
 This process will set your scene as the target scene, reconfigure your camera and create an avatar for the player. 
 
-**Important:** The SDK can only support one (1) Unity scene. 
+**Important:** The Liminal SDK can only support one (1) Unity scene. 
 
 > 1. Open or create the desired scene and ensure it is saved.
 > 2. From the menu, run: 
