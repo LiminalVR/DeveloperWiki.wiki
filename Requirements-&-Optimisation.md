@@ -1,7 +1,8 @@
 # Requirements
 
 ## Avoid / Do Not Use
-### Limapps do not support
+### Unsupported Plugins
+The following plugins are known to be incompatible with Liminal:
 * `Curvy`
 * `Postprocessing`
 
