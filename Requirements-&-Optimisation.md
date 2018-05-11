@@ -22,8 +22,8 @@ You must own the rights to all the content within your submitted app or they mus
 * Logos or direct references to brands
 * 3D models and assets must comply with re-use for commercial purpose
 
-### Minimum FPS
-* Must be >60fps on all supported devices
+## Minimum FPS
+* Experiences must maintain a framerate of at least 60fps on all supported devices, in line with requirements for the GearVR and Google Daydream platforms.
 
 # Recommendations
 
