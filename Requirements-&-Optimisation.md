@@ -19,6 +19,9 @@ The following plugins are known to be incompatible:
 ### Static Variables
 * These will be initialised the first time the experience is loaded, but not necessarily before each time it is run. If the experience depends on static variables, ensure these are correctly initialized, for example from a listener for the `ExperienceApp.Initialize` event
 
+## Single Scene
+_Experiences_ should consist of a single Unity scene. Only this scene will be included in the _.limapp_ package and attempting to load other scenes from your Unity project will not succeed.
+
 ## Ownership Rights
 You must own the rights to all the content within your submitted app or they must comply with the conditions of the original content owner.
 
