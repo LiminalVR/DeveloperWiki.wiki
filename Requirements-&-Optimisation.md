@@ -1,5 +1,8 @@
 # Requirements
 
+## Supported Unity Version
+* The only currently supported version of Unity is 2017.2.0p4
+
 ## Avoid / Do Not Use
 ### Programming Language
 * _Liminal SDK_ is intended for use with C# scripts. Scripts written in UnityScript/JavaScript and Boo are not supported.
