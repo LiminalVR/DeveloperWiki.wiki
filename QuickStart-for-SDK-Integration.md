@@ -40,11 +40,11 @@ If you have any of the SDKs above:
 **Important:** You must close Unity, otherwise the SDKs will auto-generate again. ()
 
 It is now safe to import the Liminal SDK. 
-1. If you have a previous version of _Liminal SDK_ installed, remove it be deleting the _Liminal/SDK_ folder from your project.
-1. _Assets > Import Package > Custom Package..._
-1. Choose the _LiminalSDK.unitypackage_ file (If you have not received this, please [contact Liminal](https://github.com/LiminalVR/DeveloperWiki/wiki/Contact-&-Support))
-1. Select _Open_ and the _Import Unity Package_ window will appear
-1. Click the _Import_ button at the bottom of the window to import
+> 1. If you have a previous version of _Liminal SDK_ installed, remove it be deleting the _Liminal/SDK_ folder from your project.
+> 1. _Assets > Import Package > Custom Package..._
+> 1. Choose the _LiminalSDK.unitypackage_ file (If you have not received this, please [contact Liminal](https://github.com/LiminalVR/DeveloperWiki/wiki/Contact-&-Support))
+> 1. Select _Open_ and the _Import Unity Package_ window will appear
+> 1. Click the _Import_ button at the bottom of the window to import
 
 Enter your Application ID:
 > 1. If you have not received an Application Id, [contact Liminal](https://github.com/LiminalVR/DeveloperWiki/wiki/Contact-&-Support)
