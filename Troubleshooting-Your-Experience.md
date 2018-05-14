@@ -3,13 +3,13 @@
 ## Platform App
 
 * `Cannot load app bundle locally`
-  * The path must not have space
+  * The path must not include spaces
 * Crashing upon unloading experience bundle
-  * Failure to deserialize animation curves inside a `serializable` class on instantiated objects Below are some found ways to fix the error.
+  * Failure to deserialize animation curves inside a `Serializable` class on instantiated objects Below are some found ways to fix the error.
     * Make it `private` and add the `[NonSerialized]` attribute on the field
     * Either create a reference to an animation curve elsewhere or put it in a normal class.
 
-## Building LimApp
+## Limapp Build Errors
 
 * `AssetBundle not set / Input Error:`
   * If this error appears, make sure your experience app is configured properly.
