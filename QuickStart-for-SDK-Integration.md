@@ -9,14 +9,14 @@ Open Unity and create a new project.
 Apply the following settings:
 
 **Build Settings**
-> 1. Files > Build Settings (Ctrl+Shift+B)
+> 1. _Files > Build Settings_ (Ctrl+Shift+B)
 > 2. Select Android and ensure that you have the Android build module installed.
-> 3. Switch to the Android build platform.
+> 3. Use the _Switch Platform_ button to switch to the Android build platform.
 
 **Player Settings**
-> 1. Build Settings > Player Settings
-> 2. Enable Virtual Reality supported.
-> 3. Under Virtual Reality SDKs add Oculus & Daydream.
+> 1. _Edit > Project Settings > Player_
+> 2. Expand the _XR Settings_ panel and check the _Virtual Reality Supported_ checkbox.
+> 3. Under Virtual Reality SDKs add _Oculus_ then _Daydream_.
 <img src="https://github.com/LiminalVR/DeveloperWiki/blob/master/quickstart/images/vrsdk.png" height="80"/>
 
 **Important:** Make sure Oculus SDK is above DayDream on the list, as Unity selects which SDK to use based on the order.
@@ -42,7 +42,7 @@ If you have any of the SDKs above:
 
 It is now safe to import the Liminal SDK. From the menu, select: 
 
-	Assets > Import Package > Custom Package
+	_Assets > Import Package > Custom Package_
 
 Enter your Application ID:
 > 1. If you have not received an Application Id, [contact Liminal](https://github.com/LiminalVR/DeveloperWiki/wiki/Contact-&-Support)
