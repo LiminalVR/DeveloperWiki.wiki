@@ -4,3 +4,6 @@ For questions about development, our Slack channel is a good first point of cont
 
 ### Liminal SDK 
 [API Documentation](https://liminalvr.github.io/DeveloperWiki/SDK/api/toc.html)
+
+### Email
+For general enquiries you can email us at [partner@liminalvr.com](mailto:partner@liminalvr.com).
