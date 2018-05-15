@@ -20,7 +20,7 @@
 
 * `AssemblyResolutionException: Failed to resolve assembly: 'UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null'`
   * This means it did not add `UnityEngine.dll`
-  * Most likely it is caused by a method with a self-defining parameter that uses `UnityEngine` at runtime to generate itself. 
+  * This may be caused by a method with a self-defining parameter that uses `UnityEngine` at runtime to generate itself. 
     * Such as:
       * `void Method(Space space = Space.Self);`
     * However, you can use
@@ -33,7 +33,7 @@
 ## Setting Up Project for LimApp
 
 * `FindObjectOfType()`
-  * `FindObjectOfType` will not work in the Unity `Awake` method. 
+  * `[FindObjectsOfType](https://docs.unity3d.com/ScriptReference/Object.FindObjectsOfType.html)` will not work in the Unity `Awake` method. 
   * What happens is that, all objects are turned off at the start of the scene so when `FindObjectOfType` gets called, anything that has yet to be turned on will be not be added even though it should be on.
 
 * Instantiation with nulls
