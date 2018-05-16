@@ -1,1 +1,1 @@
-<img src="images/logo.png" alt="Liminal VR Logo" height="80"/>
+<img src="images/logo.png" alt="Liminal VR Logo" height="40"/>
