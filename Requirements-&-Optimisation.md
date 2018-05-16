@@ -10,7 +10,7 @@
 ## Minimum FPS
 * _Experiences_ must maintain a framerate of at least 60fps on all supported devices, in line with requirements for the GearVR and Google Daydream platforms.
 
-## Ending Your Experience
+## Ending Your _Experience_
 * To end your _Experience_
   1. Add `using Liminal.SDK.Core;`
   2. Then call `ExperienceApp.End();` to end your _Experience_
@@ -47,7 +47,7 @@
 * [`[Serializable]`](https://docs.unity3d.com/ScriptReference/Serializable.html) classes that reference a scriptable object need the scriptable object to have the [`[PreferBinarySerialization]`](https://docs.unity3d.com/ScriptReference/PreferBinarySerialization.html) attribute
 
 ### Static Variables
-* These will be initialised the first time the experience is loaded, but not necessarily before each time it is run. 
+* These will be initialised the first time the _Experience_ is loaded, but not necessarily before each time it is run. 
 * If the _Experience_ depends on static variables, ensure these are correctly initialized.
   * For example, a listener for the `ExperienceApp.Initialize` event
 
