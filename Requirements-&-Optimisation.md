@@ -8,7 +8,7 @@
 * _Liminal SDK_ is intended for use with C# scripts. Scripts written in UnityScript/JavaScript and Boo are not supported.
 
 ### Unsupported Plugins
-Plugins can be used as normal, but imported scripts must comply with these requirements. When choosing whether to use a plugin, review its code carefully.
+Plugins can be used as normal, but imported scripts must comply with these requirements in the same way as your own scripts. When choosing whether to use a plugin, review its code carefully.
 
 The following plugins are known to be incompatible:
 * `Curvy`
