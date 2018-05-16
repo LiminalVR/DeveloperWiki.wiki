@@ -22,7 +22,7 @@ Apply the following settings:
 **Important:** Make sure Oculus SDK is above DayDream on the list, as Unity selects which SDK to use based on the order.
 
 > 4. Expand the `Other Settings` panel and set `Package Name` to anything other than default
-  * For example, com.liminal.sdkexample.
+    * For example, `com.liminal.sdkexample`
 > 5. Set `Minimum API Level` to `Android 7.0 (‘Nougat’)`
 <img src="https://github.com/LiminalVR/DeveloperWiki/blob/master/quickstart/images/package_name.png" height="80"/>
 
@@ -38,7 +38,7 @@ If you have any of the SDKs above:
 > 2. Delete the SDK files from your project via your file browser. 
 > 3. Re-open Unity
 
-**Important:** You must close Unity, otherwise the SDKs will auto-generate again. ()
+**Important:** You must close Unity, otherwise the SDKs will auto-generate again.
 
 It is now safe to import the _Liminal SDK_. 
 > 1. If you have a previous version of _Liminal SDK_ installed, remove it be deleting the _Liminal/SDK_ folder from your project.
@@ -80,7 +80,7 @@ This process will generate a .limapp file of your scene.
 
 **Standalone Limapp:** (for running in Unity Editor)
 
-> 1. Switch to the standalone platform through the build settings
+> 1. Switch to the standalone platform through the [build settings](https://docs.unity3d.com/Manual/BuildSettings.html)
 > 1. From the menu, select:
 
 	Liminal > Build > Build App (Current Platform)
