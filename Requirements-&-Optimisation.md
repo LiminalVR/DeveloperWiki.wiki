@@ -52,7 +52,7 @@
   * For example, a listener for the `ExperienceApp.Initialize` event
 
 ### DontDestroyOnLoad
-* Do not call `[DontDestroyOnLoad()](https://docs.unity3d.com/ScriptReference/Object.DontDestroyOnLoad.html)` anywhere within your scripts.
+* Do not call ['DontDestroyOnLoad()'](https://docs.unity3d.com/ScriptReference/Object.DontDestroyOnLoad.html) anywhere within your scripts.
 
 ## Ownership Rights
 You must own the rights to all the content within your submitted _Experience_ or they must comply with the conditions of the original content owner.
