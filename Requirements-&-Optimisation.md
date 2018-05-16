@@ -74,17 +74,18 @@ You must own the rights to all the content within your submitted _Experience_ or
 We highly encourage all users to have some form of screen transition for the end of their _Experience_.
 
 ### Liminal ScreenFader
-_Liminal_ supplies a screen fader with the _Liminal SDK_. This can be easily called from within your scripts.
+* _Liminal_ supplies a screen fader with the _Liminal SDK_. This can be easily called from within your scripts.
+* To fade out at the end of your experience:
 
-Add-
+  Add-
 
-`using Liminal.Core.Fader;`
+  `using Liminal.Core.Fader;`
 
-Then call-
+  Then call-
 
-`var fader = ScreenFader.Instance;`
+  `var fader = ScreenFader.Instance;`
 
-`fader.FadeTo(Color fadeColor, float fadeDuration);`
+  `fader.FadeTo(Color fadeColor, float fadeDuration);`
 
 
 ## Optimization
