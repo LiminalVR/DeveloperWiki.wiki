@@ -4,13 +4,13 @@ WIKIDOC PDFONLY -->
 
 ## What We're Looking For
 
-In addition to the information in our psychology documentation (link), here are some additional guidelines for creating effective content for the _Liminal_ platform.
+In addition to the information in our psychology documentation (link), here are some additional guidelines for creating successful content for the _Liminal_ platform.
 
 In order to create content that is effective, each _Experience_ submitted to the _Liminal_ platform will be reviewed after submission.
 
 ## Concept
 
-* Look at what _Experiences_ are currently on the platform and create a concept that isn’t too similar to what currently exists.
+* Look at the _Experiences_ that are currently on the platform and create a concept that is different to what currently exists.
 * Concepts should tie together both the psychological aim of the _Experience_ (ie: Calming) with the design in a way that is satisfying for the end user.
 * Remember that many of the users of _Liminal_ apps will not necessarily be game enthusiasts. The idea should appeal to a wide audience.
 * Duration should be 3 - 10 minutes long.
@@ -38,12 +38,12 @@ In order to create content that is effective, each _Experience_ submitted to the
   * Will the user easily understand how they are meant to interact with the _Experience_?
   * The user should never feel like they don’t understand what they are supposed to do or that something is broken in the _Experience._
   * If there may be confusion, rethink your interaction paradigm and try and simplify it.
-* With current technology, mobile VR controllers cannot track position and only work with rotation. Therefore, interactions that involve pointing and directing motion by aim work better than those than require specific location.
+* With currently supported technology, mobile VR controllers cannot track position and only work with rotation. Therefore, interactions that involve pointing and directing motion by aim work better than those than require specific location.
 * Consider what would happen if the user does not have access to a controller, would they still be able to complete the _Experience_, or is it possible to have an option for modified use without controller?
 
 ### Misc.
 
-* It’s also wise to include safeguard measures. 
+* It is also wise to include safeguard measures. 
   * For instance, in _Liminal’s Splat!_ _Experience_, if the user doesn’t activate the main sequence by looking at one of the floating paint blobs, text will appear after several seconds to help direct the user’s actions.
 * Include visual and auditory responsive elements that help the user understand when they have activated something and provide feedback to their actions.
 * Interactions that use the unique capabilities of VR, in particular 3D depth and space, are generally more interesting and satisfying.
