@@ -11,15 +11,15 @@
 * _Experiences_ must maintain a framerate of at least 60fps on all supported devices, in line with requirements for the GearVR and Google Daydream platforms.
 
 ## Ending Your Experience
-Add-
+    Add-
 
-`using Liminal.SDK.Core;`
+    `using Liminal.SDK.Core;`
 
-Then call-
+    Then call-
 
-`ExperienceApp.End();`
+    `ExperienceApp.End();`
 
-To end your _Experience_
+    To end your _Experience_
 
 ## Ensure these Settings are Applied
 
@@ -75,17 +75,17 @@ We highly encourage all users to have some form of screen transition for the end
 
 ### Liminal ScreenFader
 * _Liminal_ supplies a screen fader with the _Liminal SDK_. This can be easily called from within your scripts.
-* To fade out at the end of your experience:
+* To fade out at the end of your _Experience_:
 
-  Add-
+    Add-
 
-  `using Liminal.Core.Fader;`
+    `using Liminal.Core.Fader;`
 
-  Then call-
+    Then call-
 
-  `var fader = ScreenFader.Instance;`
+    `var fader = ScreenFader.Instance;`
 
-  `fader.FadeTo(Color fadeColor, float fadeDuration);`
+    `fader.FadeTo(Color fadeColor, float fadeDuration);`
 
 
 ## Optimization
