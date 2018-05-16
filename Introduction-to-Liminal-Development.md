@@ -23,4 +23,4 @@ The _Liminal SDK_ provides an API for interacting with these objects. Further de
 Additional tools needed to setup, work with and deploy your _Experience_ are included in the SDK. These can be found within the _Liminal_ menu in Unity Editor.
 
 ### Getting Started
-Instructions for getting started with your first _Experience_ project can be found in this [Quickstart Guide](https://github.com/LiminalVR/DeveloperWiki/wiki/QuickStart-for-SDK-Integration].
+Instructions for getting started with your first _Experience_ project can be found in this [Quickstart Guide](https://github.com/LiminalVR/DeveloperWiki/wiki/QuickStart-for-SDK-Integration).
