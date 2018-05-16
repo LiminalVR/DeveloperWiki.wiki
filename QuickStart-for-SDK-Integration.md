@@ -16,7 +16,7 @@ Apply the following settings:
 
 **Build Settings**
 > 1. `Files > Build Settings (Ctrl+Shift+B)`
-> 2. Select Android and ensure that you have the Android build module installed.
+> 2. Select Android and ensure that you have the [Android build module](https://docs.unity3d.com/Manual/android-sdksetup.html) installed.
 > 3. Use the `Switch Platform` button to switch to the Android build platform.
 
 **Player Settings**
