@@ -1,18 +1,9 @@
-# Liminal Platform
-
-_Liminal_ is a consumer platform for accessing short experiences designed to induce and augment emotional and cognitive states. Designed for mobile VR and standalone devices such as the _Go_, the platform application for Android is accessed via the _Oculus_ and _Daydream_ stores.
-
-Once the platform is installed on a device, users can access a library of content created by both _Liminal VR_ and 3rd party developers. Experiences are available to users of the platform by first entering a category arena, then selecting a specific experience from within that category. (ie _Calm_ -> _Ripple Effect_)...
-
-## Creating and submitting experiences
-
-_Liminal VR_ is working with a global network of virtual reality developers to expand the scope of experiences available. 3rd party developers, such as yourself, can create content for the _Liminal_ platform to reach an expanding audience of users. 
-
-In order to create content that is effective, each experience submitted to the _Liminal_ platform will be reviewed after submission.
 
 # What We're Looking For
 
 In addition to the information in our psychology documentation (link), here are some additional guidelines for creating quality content for the Liminal platform.
+
+In order to create content that is effective, each experience submitted to the _Liminal_ platform will be reviewed after submission.
 
 ## Concept
 
