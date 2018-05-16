@@ -12,9 +12,8 @@
 
 ## Ending Your Experience
 * To end your _Experience_
-
-1. Add `using Liminal.SDK.Core;`
-2. Then call `ExperienceApp.End();` to end your _Experience_
+  1. Add `using Liminal.SDK.Core;`
+  2. Then call `ExperienceApp.End();` to end your _Experience_
 
 ## Ensure these Settings are Applied
 
@@ -71,14 +70,12 @@ We highly encourage all users to have some form of screen transition for the end
 ### Liminal ScreenFader
 * _Liminal_ supplies a screen fader with the _Liminal SDK_. This can be easily called from within your scripts.
 * To fade out at the end of your _Experience_:
-
   1. Add `using Liminal.Core.Fader;`
-
   2. Then call-
 
-    `var fader = ScreenFader.Instance;`
+      `var fader = ScreenFader.Instance;`
 
-    `fader.FadeTo(Color fadeColor, float fadeDuration);`
+      `fader.FadeTo(Color fadeColor, float fadeDuration);`
 
 
 ## Optimization
