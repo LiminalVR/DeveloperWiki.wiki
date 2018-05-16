@@ -11,6 +11,7 @@
 * _Experiences_ must maintain a framerate of at least 60fps on all supported devices, in line with requirements for the GearVR and Google Daydream platforms.
 
 ## Ending Your Experience
+* To end your Experience-
     Add-
 
     `using Liminal.SDK.Core;`
