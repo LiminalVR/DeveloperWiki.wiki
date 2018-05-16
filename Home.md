@@ -6,7 +6,7 @@ _Liminal_ is a consumer platform for accessing short experiences designed to ind
 
 Once the _Liminal App_ is installed on a device, users can access a library of content created by both _Liminal VR_ and 3rd party developers. _Experiences_ are available to users of the platform by first entering a category arena, then selecting a specific experience from within that category. (ie _Calm_ -> _Ripple Effect_)...
 
-_Liminal VR_ is working with a global network of virtual reality developers to expand the scope of experiences available. 3rd party developers, such as yourself, can create content for the _Liminal_ platform to reach an expanding audience of users. 
+_Liminal VR_ is working with a global network of virtual reality developers to expand the scope of experiences available. Third party developers, such as yourself, can create content for the _Liminal_ platform to reach an expanding audience of users. [Signup at LiminalVR.com](http://liminalvr.com/partners/)
 
 ## Getting Started
 
