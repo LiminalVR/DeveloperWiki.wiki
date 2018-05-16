@@ -10,6 +10,9 @@
 ## Minimum FPS
 * _Experiences_ must maintain a framerate of at least 60fps on all supported devices, in line with requirements for the GearVR and Google Daydream platforms.
 
+## Sound
+* Ensure your sound files have been normalised. This will assist your sound levels in being similar to those within the platform.
+
 ## Ending Your _Experience_
 * To end your _Experience_
   1. Add `using Liminal.SDK.Core;`
