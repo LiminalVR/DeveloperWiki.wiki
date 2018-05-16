@@ -9,14 +9,27 @@ _Experiences_ should consist of a single Unity scene. Only this scene will be in
 ## Minimum FPS
 * Experiences must maintain a framerate of at least 60fps on all supported devices, in line with requirements for the GearVR and Google Daydream platforms.
 
+## Ending Your Experience
+Add
+`using Liminal.SDK.Core;`
+Then call
+`ExperienceApp.End();`
+To end your _Experience_
+
 ## Ensure these Settings are Applied
 
-Single Pass Rendering
+#### Single Pass Rendering
 `Edit > Project Settings > Player > Android > XR Settings > Stereo Rendering Method = Single Pass (Preview)`
 
 ## Avoid / Do Not Use
 ### Programming Language
 * _Liminal SDK_ is intended for use with C# scripts. Scripts written in UnityScript/JavaScript and Boo are not supported.
+
+### Global State
+Do not change the global state of the project within your scripts.
+
+### Timescale
+Do not change the timescale. It should always be set to the default value of 1.
 
 ### Unsupported Plugins
 Plugins can be used as normal, but imported scripts must comply with these requirements in the same way as your own scripts. When choosing whether to use a plugin, review its code as well as its terms and conditions carefully.
@@ -35,6 +48,9 @@ We discourage using licensed plugins.
 
 ### Static Variables
 * These will be initialised the first time the experience is loaded, but not necessarily before each time it is run. If the experience depends on static variables, ensure these are correctly initialized, for example from a listener for the `ExperienceApp.Initialize` event
+
+### DontDestroyOnLoad
+Do not call `DontDestroyOnLoad()` anywhere within your scripts.
 
 ## Ownership Rights
 You must own the rights to all the content within your submitted app or they must comply with the conditions of the original content owner.
