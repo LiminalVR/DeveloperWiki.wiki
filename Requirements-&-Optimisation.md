@@ -70,6 +70,22 @@ You must own the rights to all the content within your submitted _Experience_ or
 
 # Recommendations
 
+## Ending Your Experience
+We highly encourage all users to have some form of screen transition for the end of their _Experience_.
+
+### Liminal ScreenFader
+_Liminal_ supplies a screen fader with the _Liminal SDK_. This can be easily called from within your scripts.
+
+Add-
+
+`using Liminal.Core.Fader;`
+
+Then call-
+
+_var fader = ScreenFader.Instance;_
+_fader.FadeTo(Color fadeColor, float fadeDuration);_
+
+
 ## Optimization
 **Everything You Need to Know to Develop for Oculus Go** _by Oculus_ (20th April 2018)
 https://developer.oculus.com/blog/everything-you-need-to-know-to-develop-for-oculus-go/
