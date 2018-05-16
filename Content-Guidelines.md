@@ -1,13 +1,13 @@
 
 # What We're Looking For
 
-In addition to the information in our psychology documentation (link), here are some additional guidelines for creating quality content for the Liminal platform.
+In addition to the information in our psychology documentation (link), here are some additional guidelines for creating quality content for the _Liminal_ platform.
 
 In order to create content that is effective, each experience submitted to the _Liminal_ platform will be reviewed after submission.
 
 ## Concept
 
-* Look at what experiences are currently on the Platform and create a concept that isn’t too similar to what currently exists.
+* Look at what _Experiences_ are currently on the platform and create a concept that isn’t too similar to what currently exists.
 * Concepts should tie together both the psychological aim of the experience (ie: Calming) with the design in a way that is satisfying for the end user.
 * Remember that many of the users of _Liminal_ apps will not necessarily be game enthusiasts. The idea should appeal to a wide audience.
 * Duration should be 3 - 10 minutes long.
@@ -16,7 +16,7 @@ In order to create content that is effective, each experience submitted to the _
 ## Design
 
 * Is the design supported by the research from our psych docs?
-* Are the aesthetics of the experience that you are creating consistent? Unless there is a clearly user-motivated reason why, art styles should not clash in different areas or moments of the experience. In addition, elements such as sound and the interface should have a consistent implementation.
+* Are the aesthetics of the _Experience_ that you are creating consistent? Unless there is a clearly user-motivated reason why, art styles should not clash in different areas or moments of the experience. In addition, elements such as sound and the interface should have a consistent implementation.
 * Make use of VR space - both in terms of depth and 360 environment. 
 * It's possible to have an engaging experience where the user spends most of their time looking between 90 and 180 degrees. However, the 3D design should help direct the user’s gaze towards the relevant area. Other space in the 360 environment should support the main focus of the design.
 * _Liminal_ encourages users to wear headphones while using the platform. Unfortunately, there is no guarantee they will always be able to hear well due to factors such as environment noise, headphone quality, etc. Ensure that the essential elements in your project rely on more than just sound to be successful.
@@ -30,9 +30,9 @@ In order to create content that is effective, each experience submitted to the _
 
 ### Controllers
 
-* Use controllers - there are more possibilities if your experience is interactive.
+* Use controllers - there are more possibilities if your _Experience_ is interactive.
 * Are the controls intuitive? 
-  * Will the user easily understand how they are meant to interact with the experience?
+  * Will the user easily understand how they are meant to interact with the _Experience_?
   * The user should never feel like they don’t understand what they are supposed to do or that something is broken in the experience.
   * If there may be confusion, rethink your interaction paradigm and try and simplify it.
 * With current technology, mobile VR controllers cannot track position and only work with rotation. Therefore, interactions that involve pointing and directing motion by aim work better than those than require specific location.
@@ -41,7 +41,7 @@ In order to create content that is effective, each experience submitted to the _
 ### Misc.
 
 * It’s also wise to include safeguard measures. 
-  * For instance, in _Liminal’s Splat!_ experience, if the user doesn’t activate the main sequence by looking at one of the floating paint blobs, text will appear after several seconds to help direct the user’s actions.
+  * For instance, in _Liminal’s Splat!_ _Experience_, if the user doesn’t activate the main sequence by looking at one of the floating paint blobs, text will appear after several seconds to help direct the user’s actions.
 * Include visual and auditory responsive elements that help the user understand when they have activated something and provide feedback to their actions.
 * Interactions that use the unique capabilities of VR, in particular 3D depth and space, are generally more interesting and satisfying.
 
