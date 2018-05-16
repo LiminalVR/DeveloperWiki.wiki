@@ -4,7 +4,7 @@
 * The only version of Unity we currently support is [2017.2.0p4](https://unity3d.com/unity/qa/patch-releases/2017.2.0p4)
 
 ## Single Scene
-_Experiences_ should consist of a single Unity scene. Only this scene will be included in the _.limapp_ package and attempting to load other scenes from your Unity project will not succeed.
+* _Experiences_ should consist of a single Unity scene. Only this scene will be included in the _.limapp_ package and attempting to load other scenes from your Unity project will not succeed.
 
 ## Minimum FPS
 * _Experiences_ must maintain a framerate of at least 60fps on all supported devices, in line with requirements for the GearVR and Google Daydream platforms.
@@ -30,16 +30,16 @@ To end your _Experience_
 * _Liminal SDK_ is intended for use with C# scripts. Scripts written in UnityScript/JavaScript and Boo are not supported.
 
 ### Global State
-Do not change the global state of the project within your scripts.
+* Do not change the global state of the project within your scripts.
 
 ### Timescale
-Do not change the timescale. It should always be set to the default value of 1.
+* Do not change the timescale. It should always be set to the default value of 1.
 
 ### Unsupported Plugins
 Plugins can be used as normal, but imported scripts must comply with these requirements in the same way as your own scripts. When choosing whether to use a plugin, review its code as well as its terms and conditions carefully.
 
 #### Licensing
-We discourage using licensed plugins.
+* We discourage using licensed plugins.
 
 #### Known Incompatibility
 * `Curvy`
@@ -54,7 +54,7 @@ We discourage using licensed plugins.
 * These will be initialised the first time the experience is loaded, but not necessarily before each time it is run. If the _Experience_ depends on static variables, ensure these are correctly initialized, for example from a listener for the `ExperienceApp.Initialize` event
 
 ### DontDestroyOnLoad
-Do not call `DontDestroyOnLoad()` anywhere within your scripts.
+* Do not call `DontDestroyOnLoad()` anywhere within your scripts.
 
 ## Ownership Rights
 You must own the rights to all the content within your submitted _Experience_ or they must comply with the conditions of the original content owner.
