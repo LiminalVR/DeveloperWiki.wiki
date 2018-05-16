@@ -1,4 +1,4 @@
-The Liminal Platform runs experiences that are packaged using a custom file format called _.limapp_. Importing the Liminal SDK will allow you export your project as a limapp.
+The _Liminal Platform_ runs experiences that are packaged using a custom file format called _.limapp_. Importing the _Liminal SDK_ will allow you export your project as a limapp.
 
 ### Step 1: Create a new project
 Open Unity and create a new project. 
@@ -28,7 +28,7 @@ Apply the following settings:
 <a name="importsdk"></a>
 ### Step 3: Importing the Liminal SDK
 
-The Liminal SDK provides its own copies of the Oculus VR & Gear VR SDKs. Before importing the Liminal SDK, check that these SDKs are not already included in your project:
+The _Liminal SDK_ provides its own copies of the Oculus VR & Gear VR SDKs. Before importing the _Liminal SDK_, check that these SDKs are not already included in your project:
 > * OVR (Oculus)
 > * GVR (Google VR)
 
@@ -56,7 +56,7 @@ Enter your Application ID:
 ### Step 4: Setup Application Scene
 This process will set your scene as the target scene, reconfigure your camera and create an avatar for the player. 
 
-**Important:** The Liminal SDK can only support one Unity scene. 
+**Important:** The _Liminal SDK_ can only support one Unity scene. 
 
 > 1. Open or create the desired scene and ensure it is saved.
 > 2. From the menu, select: 
