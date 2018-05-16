@@ -83,6 +83,7 @@ Add-
 Then call-
 
 `var fader = ScreenFader.Instance;`
+
 `fader.FadeTo(Color fadeColor, float fadeDuration);`
 
 
