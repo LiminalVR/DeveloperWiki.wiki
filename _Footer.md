@@ -1,1 +1,1 @@
-![Liminal VR Logo](images/logo.png)
+![Liminal VR Logo](images/logo.png | height=80)
