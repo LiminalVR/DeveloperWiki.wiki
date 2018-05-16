@@ -3,7 +3,7 @@
 ## Errors Running Your _Experience_ as a .limapp Package
 
 * Crash on unloading
-  * This may be due to a failure to deserialize [`AnimationCurve`s](https://docs.unity3d.com/ScriptReference/AnimationCurve.html) inside a [`[Serializable]`](https://docs.unity3d.com/ScriptReference/Serializable.html) class on instantiated objects. Workarounds include:
+  * This may be due to a failure to deserialize [`AnimationCurves`](https://docs.unity3d.com/ScriptReference/AnimationCurve.html) inside a [`[Serializable]`](https://docs.unity3d.com/ScriptReference/Serializable.html) class on instantiated objects. Workarounds include:
     * Make the field `private` and add the [`[NonSerialized]`](https://docs.unity3d.com/ScriptReference/NonSerialized.html) attribute
     * Move the reference into a component that doesn't use [`[Serializable]`](https://docs.unity3d.com/ScriptReference/Serializable.html)
     * Create the reference at runtime
@@ -26,8 +26,8 @@
     * e.g. `void MyMethod(Space space);`
 
 * `ReflectionTypeLoadException: The classes in the module cannot be loaded:`
-  * May be a result of including a .DLL (for example in a plugin) built with an unsupported version of C#
-* For general issues involving Assemblies/.DLLs, the `Liminal -> Build -> List Included Assembly` tool provides a way to see which Assemblies will be included in the `.limapp`.
+  * May be a result of including a `.DLL` (for example in a plugin) built with an unsupported version of C#
+* For general issues involving `Assemblies/.DLLs`, the `Liminal -> Build -> List Included Assembly` tool provides a way to see which Assemblies will be included in the `.limapp`.
 
 ## Initialisation
 
