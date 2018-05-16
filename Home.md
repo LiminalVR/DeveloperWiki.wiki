@@ -17,6 +17,7 @@ WIKIDOC CONFIG -->
   <STYLE type='text/css'>
 	html { font-family: Verdana, Geneva, sans-serif; font-size: 13px; }
 	.covertitle { padding-top: 40%; text-align: right; font-size: 40px; }
+	.coverinfo { font-size: 20px; padding-top: 20%; }
 	.generated { font-size: 12px; }
 
 	table { border-collapse: collapse;  margin: 1em auto 1em auto; width: 90%; border: 1px solid #ccc; }
@@ -40,6 +41,12 @@ WIKIDOC HTMLHEAD -->
 </html>
 WIKIDOC HTMLFOOT -->
 
+<!-- WIKIDOC COVER
+<div class='covertitle'><b>Liminal Developer Wiki</b><br>
+<div class='coverinfo'>Please visit the Wiki online at <a href='https://github.com/LiminalVR/DeveloperWiki/wiki'>https://github.com/LiminalVR/DeveloperWiki/wiki</a><br>for the most up to date information</div>
+<br>
+<span class='generated'>###_WIKIDOC_GENDATE_###</span></div>
+WIKIDOC COVER -->
 
 # Welcome to the Liminal Developer Wiki!
 
