@@ -11,16 +11,19 @@
 ## .limapp Build Errors
 
 * `AssetBundle not set / Input Error:`
-  * If this error appears, make sure your experience app is configured properly. Try running `Liminal -> Build -> Setup App Scene`.
+  * If this error appears, make sure your _Experience_ app is configured properly. 
+  * Try running `Liminal -> Build -> Setup App Scene`.
 * Unable to build specific scenes
   * Open the scene you want to build and select `Liminal -> Build -> Setup App Scene`
-  * This option may modify your scene structure. Ensure you have a backup of the current scene.
+    * This option may modify your scene structure.
+    * Ensure you have a backup of the current scene.
 
 * `AssemblyResolutionException: Failed to resolve assembly: 'UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null'`
   * This is a result of `UnityEngine.dll` not being included in the `.limapp` package
   * May be caused by a method with a default parameter that references `UnityEngine` 
-    * e.g.: `void MyMethod(Space space = Space.Self);`
-    * Methods without default parameters can reference `UnityEngine` types as normal, e.g. `void MyMethod(Space space);`
+    * e.g. `void MyMethod(Space space = Space.Self);`
+  * Methods without default parameters can reference `UnityEngine` types as normal
+    * e.g. `void MyMethod(Space space);`
 
 * `ReflectionTypeLoadException: The classes in the module cannot be loaded:`
   * May be a result of including a .DLL (for example in a plugin) built with an unsupported version of C#
