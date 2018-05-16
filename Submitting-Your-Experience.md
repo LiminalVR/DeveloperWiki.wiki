@@ -1,3 +1,7 @@
+<!-- WIKIDOC PDFONLY
+<h1>###_WIKIDOC_TITLE_###</h1>
+WIKIDOC PDFONLY -->
+
 If you've been asked to share your project with the Liminal VR team, please send us all the Unity project including all files required to build the _Experience_ using one of the following methods:
 
 ### GitHub (Preferred)
