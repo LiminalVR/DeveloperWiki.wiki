@@ -17,7 +17,7 @@ This process will generate a .limapp file of your scene.
 
 **Standalone Limapp:** (for running in Unity Editor)
 
-> 1. Switch to the `Standalone Platform` through the [build settings](https://docs.unity3d.com/Manual/BuildSettings.html)
+> 1. Switch to the `Standalone Platform` through the [`Build Settings`](https://docs.unity3d.com/Manual/BuildSettings.html)
 > 1. From the menu, select:
 
 	Liminal > Build > Build App (Current Platform)
