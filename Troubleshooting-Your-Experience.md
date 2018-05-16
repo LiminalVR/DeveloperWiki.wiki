@@ -1,40 +1,35 @@
 # Troubleshooting
 
-## Platform App
+## Errors Running Your _Experience_ as a .limapp Package
 
-* `Cannot load app bundle locally`
-  * The path must not include spaces
-* Crashing upon unloading experience bundle
-  * Failure to deserialize animation curves inside a `Serializable` class on instantiated objects Below are some found ways to fix the error.
-    * Make it `private` and add the `[NonSerialized]` attribute on the field
-    * Either create a reference to an animation curve elsewhere or put it in a normal class.
+* Crash on unloading
+  * This may be due to a failure to deserialize [`AnimationCurve`s](https://docs.unity3d.com/ScriptReference/AnimationCurve.html) inside a [`[Serializable]`](https://docs.unity3d.com/ScriptReference/Serializable.html) class on instantiated objects. Workarounds include:
+    * Make the field `private` and add the [`[NonSerialized]`](https://docs.unity3d.com/ScriptReference/NonSerialized.html) attribute
+    * Move the reference into a component that doesn't use [`[Serializable]`](https://docs.unity3d.com/ScriptReference/Serializable.html)
+    * Create the reference at runtime
 
-## Limapp Build Errors
+## .limapp Build Errors
 
 * `AssetBundle not set / Input Error:`
-  * If this error appears, make sure your experience app is configured properly.
+  * If this error appears, make sure your experience app is configured properly. Try running `Liminal -> Build -> Setup App Scene`.
 * Unable to build specific scenes
-  * Go to the scene you want to build
-  * `Liminal -> Build -> Setup App Scene`
-  * If you've already have it set up, it will just pick it and won't mess up your scene set up, but make sure you create a backup the first time! There is a chance it may re-organise your scene structure.
+  * Open the scene you want to build and select `Liminal -> Build -> Setup App Scene`
+  * This option may modify your scene structure. Ensure you have a backup of the current scene.
 
 * `AssemblyResolutionException: Failed to resolve assembly: 'UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null'`
-  * This means it did not add `UnityEngine.dll`
-  * This may be caused by a method with a self-defining parameter that uses `UnityEngine` at runtime to generate itself. 
-    * Such as:
-      * `void Method(Space space = Space.Self);`
-    * However, you can use
-      * `void Method(Space space);`
+  * This is a result of `UnityEngine.dll` not being included in the `.limapp` package
+  * May be caused by a method with a default parameter that references `UnityEngine` 
+    * e.g.: `void MyMethod(Space space = Space.Self);`
+    * Methods without default parameters can reference `UnityEngine` types as normal, e.g. `void MyMethod(Space space);`
 
 * `ReflectionTypeLoadException: The classes in the module cannot be loaded:`
-  * Newer version of C#.
-  * Issues with `Assembly/Plugins/.DLL`, `Liminal -> Build -> List Included Assembly`
+  * May be a result of including a .DLL (for example in a plugin) built with an unsupported version of C#
+* For general issues involving Assemblies/.DLLs, the `Liminal -> Build -> List Included Assembly` tool provides a way to see which Assemblies will be included in the `.limapp`.
 
-## Setting Up Project for LimApp
+## Initialisation
 
-* `FindObjectOfType()`
-  * `[FindObjectsOfType](https://docs.unity3d.com/ScriptReference/Object.FindObjectsOfType.html)` will not work in the Unity `Awake` method. 
-  * What happens is that, all objects are turned off at the start of the scene so when `FindObjectOfType` gets called, anything that has yet to be turned on will be not be added even though it should be on.
+* [`FindObjectsOfType()`](https://docs.unity3d.com/ScriptReference/Object.FindObjectsOfType.html) may not work as expected when called from [`MonoBehaviour.Awake`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html). 
+  When the _Liminal App_ runs an _Experience_, GameObjects are disabled at the start of scene intialisation. `FindObjectOfType()` may therefore fail to include objects that have yet to be re-enabled.
 
-* Instantiation with nulls
-  * If your object has any `serializable` classes on the instantiated object, a quick fix may be to reference it from the scene instead of project. This seems to fix `null` issues.
+* Instantiation with `null`
+  * If your object has any [`[Serializable]`](https://docs.unity3d.com/ScriptReference/Serializable.html) classes on the instantiated object, a quick fix may be to reference it from the scene instead of project. This seems to fix `null` issues.

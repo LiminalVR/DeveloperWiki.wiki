@@ -21,3 +21,6 @@ _Liminal VR_ is working with a global network of virtual reality developers to e
 * [Troubleshooting Your Experience](https://github.com/LiminalVR/DeveloperWiki/wiki/Troubleshooting-Your-Experience) has a list of common technical issues and how to resolve them
 * For further assistance, [Contact & Support](https://github.com/LiminalVR/DeveloperWiki/wiki/Contact-&-Support) offers ways of getting in touch with the _Liminal_ team
   
+## What's New
+
+Watch this space for news as the _Liminal Developer Wiki_ continues to grow

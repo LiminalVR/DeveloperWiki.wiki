@@ -52,7 +52,7 @@
 ### [Serializable] Classes
 * These classes need to have a constructor without an argument if they use constructors.
 * Data may be lost during instantiation if the object is not in the scene.
-* Serializable classes that reference a scriptable object need the scriptable object to have `[PreferBinarySerialize]` attribute.
+* [`[Serializable]`](https://docs.unity3d.com/ScriptReference/Serializable.html) classes that reference a scriptable object need the scriptable object to have the [`[PreferBinarySerialization]`](https://docs.unity3d.com/ScriptReference/PreferBinarySerialization.html) attribute
 
 ### Static Variables
 * These will be initialised the first time the experience is loaded, but not necessarily before each time it is run. 
