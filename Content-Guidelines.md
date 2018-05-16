@@ -3,7 +3,7 @@
 
 In addition to the information in our psychology documentation (link), here are some additional guidelines for creating quality content for the _Liminal_ platform.
 
-In order to create content that is effective, each E_xperience_ submitted to the _Liminal_ platform will be reviewed after submission.
+In order to create content that is effective, each _Experience_ submitted to the _Liminal_ platform will be reviewed after submission.
 
 ## Concept
 
