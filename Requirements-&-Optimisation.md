@@ -11,9 +11,12 @@ _Experiences_ should consist of a single Unity scene. Only this scene will be in
 
 ## Ending Your Experience
 Add
+
 `using Liminal.SDK.Core;`
 Then call
+
 `ExperienceApp.End();`
+
 To end your _Experience_
 
 ## Ensure these Settings are Applied
