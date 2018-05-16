@@ -8,7 +8,7 @@ In order to create content that is effective, each _Experience_ submitted to the
 ## Concept
 
 * Look at what _Experiences_ are currently on the platform and create a concept that isn’t too similar to what currently exists.
-* Concepts should tie together both the psychological aim of the experience (ie: Calming) with the design in a way that is satisfying for the end user.
+* Concepts should tie together both the psychological aim of the _Experience_ (ie: Calming) with the design in a way that is satisfying for the end user.
 * Remember that many of the users of _Liminal_ apps will not necessarily be game enthusiasts. The idea should appeal to a wide audience.
 * Duration should be 3 - 10 minutes long.
 * Consider the replayability of your _Experience_ if you want returning users.
@@ -16,9 +16,9 @@ In order to create content that is effective, each _Experience_ submitted to the
 ## Design
 
 * Is the design supported by the research from our psych docs?
-* Are the aesthetics of the _Experience_ that you are creating consistent? Unless there is a clearly user-motivated reason why, art styles should not clash in different areas or moments of the experience. In addition, elements such as sound and the interface should have a consistent implementation.
+* Are the aesthetics of the _Experience_ that you are creating consistent? Unless there is a clearly user-motivated reason why, art styles should not clash in different areas or moments of the _Experience_. In addition, elements such as sound and the interface should have a consistent implementation.
 * Make use of VR space - both in terms of depth and 360 environment. 
-* It's possible to have an engaging experience where the user spends most of their time looking between 90 and 180 degrees. However, the 3D design should help direct the user’s gaze towards the relevant area. Other space in the 360 environment should support the main focus of the design.
+* It's possible to have an engaging _Experience_ where the user spends most of their time looking between 90 and 180 degrees. However, the 3D design should help direct the user’s gaze towards the relevant area. Other space in the 360 environment should support the main focus of the design.
 * _Liminal_ encourages users to wear headphones while using the platform. Unfortunately, there is no guarantee they will always be able to hear well due to factors such as environment noise, headphone quality, etc. Ensure that the essential elements in your project rely on more than just sound to be successful.
 * Users in VR establish their relationship with their physical location by subconsciously determining a frame of reference that acts as a stable reference to surrounding content. For instance, a cockpit surrounding the user may effectively act as a frame of reference in a flight simulator. This has more to do with what the person identifies as most important to their personal stability in the spatial environment than what is the largest scale phenomenon surrounding them, though they can often be one and the same.
 * VR sickness - designs should ensure that the majority of users will not feel dizzy, nauseous, or show other signs of VR sickness.
