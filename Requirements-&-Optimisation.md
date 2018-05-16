@@ -25,10 +25,9 @@
 * _Liminal SDK_ is intended for use with C# scripts. Scripts written in UnityScript/JavaScript and Boo are not supported.
 
 ### Global State
-* Do not change the global state of the project within your scripts.
-
-### Timescale
-* Do not change the [`timeScale`](https://docs.unity3d.com/ScriptReference/Time-timeScale.html). It should always be set to the default value of 1.
+* Do not change Unity's global state from within your scripts
+* For example, [`Time.timeScale`](https://docs.unity3d.com/ScriptReference/Time-timeScale.html). It should always be left at the default value of 1.
+* Other examples include [`QualitySettings`](https://docs.unity3d.com/ScriptReference/QualitySettings.html), [`Graphics`](https://docs.unity3d.com/ScriptReference/Graphics.html) etc.
 
 ### Unsupported Plugins
 * Plugins can be used as normal, but imported scripts must comply with these requirements in the same way as your own scripts. 
