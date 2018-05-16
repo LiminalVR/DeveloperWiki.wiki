@@ -11,7 +11,7 @@ In order to create content that is effective, each _Experience_ submitted to the
 * Concepts should tie together both the psychological aim of the experience (ie: Calming) with the design in a way that is satisfying for the end user.
 * Remember that many of the users of _Liminal_ apps will not necessarily be game enthusiasts. The idea should appeal to a wide audience.
 * Duration should be 3 - 10 minutes long.
-* Consider the replayability of your experience if you want returning users.
+* Consider the replayability of your _Experience_ if you want returning users.
 
 ## Design
 
