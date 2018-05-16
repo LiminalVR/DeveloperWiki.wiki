@@ -28,7 +28,7 @@
 * Do not change the global state of the project within your scripts.
 
 ### Timescale
-* Do not change the timescale. It should always be set to the default value of 1.
+* Do not change the [`timeScale`](https://docs.unity3d.com/ScriptReference/Time-timeScale.html). It should always be set to the default value of 1.
 
 ### Unsupported Plugins
 * Plugins can be used as normal, but imported scripts must comply with these requirements in the same way as your own scripts. 
@@ -52,7 +52,7 @@
 ** For example, a listener for the `ExperienceApp.Initialize` event
 
 ### DontDestroyOnLoad
-* Do not call `DontDestroyOnLoad()` anywhere within your scripts.
+* Do not call `[DontDestroyOnLoad()](https://docs.unity3d.com/ScriptReference/Object.DontDestroyOnLoad.html)` anywhere within your scripts.
 
 ## Ownership Rights
 You must own the rights to all the content within your submitted _Experience_ or they must comply with the conditions of the original content owner.
@@ -79,11 +79,8 @@ We highly encourage all users to have some form of screen transition for the end
 
 
 ## Optimization
-**Everything You Need to Know to Develop for Oculus Go** _by Oculus_ (20th April 2018)
-https://developer.oculus.com/blog/everything-you-need-to-know-to-develop-for-oculus-go/
+**[Everything You Need to Know to Develop for Oculus Go](https://developer.oculus.com/blog/everything-you-need-to-know-to-develop-for-oculus-go/)** _by Oculus_ (20th April 2018)
 
-**Squeezing Performance out of your Unity Gear VR Game** _by Oculus_ (12th May 2015))
-https://developer.oculus.com/blog/squeezing-performance-out-of-your-unity-gear-vr-game/
+**[Squeezing Performance out of your Unity Gear VR Game](https://developer.oculus.com/blog/squeezing-performance-out-of-your-unity-gear-vr-game/)** _by Oculus_ (12th May 2015))
 
-**Unity: Android Optimisation Guide** _by IronEqual_ (18th August 2017)
-https://medium.com/ironequal/android-optimization-with-unity-3504b34f00b0
+**[Unity: Android Optimisation Guide](https://medium.com/ironequal/android-optimization-with-unity-3504b34f00b0)** _by IronEqual_ (18th August 2017)
