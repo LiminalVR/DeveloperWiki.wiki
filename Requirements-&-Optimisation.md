@@ -82,8 +82,8 @@ Add-
 
 Then call-
 
-_var fader = ScreenFader.Instance;_
-_fader.FadeTo(Color fadeColor, float fadeDuration);_
+`var fader = ScreenFader.Instance;`
+`fader.FadeTo(Color fadeColor, float fadeDuration);`
 
 
 ## Optimization
