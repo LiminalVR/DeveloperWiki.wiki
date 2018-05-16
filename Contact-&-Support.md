@@ -10,6 +10,7 @@ For general enquiries you can email us at [partner@liminalvr.com](mailto:partner
 
 ### Our Website
 More information about Liminal VR can be found at http://liminalvr.com
+
 Signup to become a Development Partner at http://liminalvr.com/partners/
 
 ### Useful Resources
