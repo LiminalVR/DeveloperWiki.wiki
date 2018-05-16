@@ -33,10 +33,10 @@ In order to create content that is effective, each _Experience_ submitted to the
 * Use controllers - there are more possibilities if your _Experience_ is interactive.
 * Are the controls intuitive? 
   * Will the user easily understand how they are meant to interact with the _Experience_?
-  * The user should never feel like they don’t understand what they are supposed to do or that something is broken in the experience.
+  * The user should never feel like they don’t understand what they are supposed to do or that something is broken in the _Experience._
   * If there may be confusion, rethink your interaction paradigm and try and simplify it.
 * With current technology, mobile VR controllers cannot track position and only work with rotation. Therefore, interactions that involve pointing and directing motion by aim work better than those than require specific location.
-* Consider what would happen if the user does not have access to a controller, would they still be able to complete the experience, or is it possible to have an option for modified use without controller?
+* Consider what would happen if the user does not have access to a controller, would they still be able to complete the _Experience_, or is it possible to have an option for modified use without controller?
 
 ### Misc.
 
