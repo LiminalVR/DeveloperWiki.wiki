@@ -1,16 +1,30 @@
 # Requirements
 
 ## Supported Unity Version
-* The only version of Unity we currently support is 2017.2.0p4
+* The only version of Unity we currently support is [2017.2.0p4](https://unity3d.com/unity/qa/patch-releases/2017.2.0p4)
+
+## Single Scene
+_Experiences_ should consist of a single Unity scene. Only this scene will be included in the _.limapp_ package and attempting to load other scenes from your Unity project will not succeed.
+
+## Minimum FPS
+* Experiences must maintain a framerate of at least 60fps on all supported devices, in line with requirements for the GearVR and Google Daydream platforms.
+
+## Ensure these Settings are Applied
+
+Single Pass Rendering
+`Edit > Project Settings > Player > Android > XR Settings > Stereo Rendering Method = Single Pass (Preview)`
 
 ## Avoid / Do Not Use
 ### Programming Language
 * _Liminal SDK_ is intended for use with C# scripts. Scripts written in UnityScript/JavaScript and Boo are not supported.
 
 ### Unsupported Plugins
-Plugins can be used as normal, but imported scripts must comply with these requirements in the same way as your own scripts. When choosing whether to use a plugin, review its code carefully.
+Plugins can be used as normal, but imported scripts must comply with these requirements in the same way as your own scripts. When choosing whether to use a plugin, review its code as well as its terms and conditions carefully.
 
-The following plugins are known to be incompatible:
+#### Licensing
+We discourage using licensed plugins.
+
+#### Known Incompatibility
 * `Curvy`
 * `Postprocessing`
 
@@ -22,9 +36,6 @@ The following plugins are known to be incompatible:
 ### Static Variables
 * These will be initialised the first time the experience is loaded, but not necessarily before each time it is run. If the experience depends on static variables, ensure these are correctly initialized, for example from a listener for the `ExperienceApp.Initialize` event
 
-## Single Scene
-_Experiences_ should consist of a single Unity scene. Only this scene will be included in the _.limapp_ package and attempting to load other scenes from your Unity project will not succeed.
-
 ## Ownership Rights
 You must own the rights to all the content within your submitted app or they must comply with the conditions of the original content owner.
 
@@ -32,9 +43,6 @@ You must own the rights to all the content within your submitted app or they mus
 * Copyrighted music
 * Logos or direct references to brands
 * 3D models and assets must comply with re-use for commercial purpose
-
-## Minimum FPS
-* Experiences must maintain a framerate of at least 60fps on all supported devices, in line with requirements for the GearVR and Google Daydream platforms.
 
 # Recommendations
 
