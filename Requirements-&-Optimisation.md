@@ -4,17 +4,18 @@
 * The only version of Unity we currently support is [2017.2.0p4](https://unity3d.com/unity/qa/patch-releases/2017.2.0p4)
 
 ## Single Scene
-* _Experiences_ should consist of a single Unity scene. Only this scene will be included in the _.limapp_ package and attempting to load other scenes from your Unity project will not succeed.
+* _Experiences_ should consist of a single Unity scene. 
+* Only this scene will be included in the _.limapp_ package and attempting to load other scenes from your Unity project will not succeed.
 
 ## Minimum FPS
 * _Experiences_ must maintain a framerate of at least 60fps on all supported devices, in line with requirements for the GearVR and Google Daydream platforms.
 
 ## Ending Your Experience
-Add
+Add-
 
 `using Liminal.SDK.Core;`
 
-Then call
+Then call-
 
 `ExperienceApp.End();`
 
@@ -36,7 +37,8 @@ To end your _Experience_
 * Do not change the timescale. It should always be set to the default value of 1.
 
 ### Unsupported Plugins
-Plugins can be used as normal, but imported scripts must comply with these requirements in the same way as your own scripts. When choosing whether to use a plugin, review its code as well as its terms and conditions carefully.
+* Plugins can be used as normal, but imported scripts must comply with these requirements in the same way as your own scripts. 
+* When choosing whether to use a plugin, review its code as well as its terms and conditions carefully.
 
 #### Licensing
 * We discourage using licensed plugins.
@@ -48,10 +50,12 @@ Plugins can be used as normal, but imported scripts must comply with these requi
 ### [Serializable] Classes
 * These classes need to have a constructor without an argument if they use constructors.
 * Data may be lost during instantiation if the object is not in the scene.
-* Serializable classes that reference a scriptable object need the scriptable object to have `[PreferBinarySerialize]` attribute
+* Serializable classes that reference a scriptable object need the scriptable object to have `[PreferBinarySerialize]` attribute.
 
 ### Static Variables
-* These will be initialised the first time the experience is loaded, but not necessarily before each time it is run. If the _Experience_ depends on static variables, ensure these are correctly initialized, for example from a listener for the `ExperienceApp.Initialize` event
+* These will be initialised the first time the experience is loaded, but not necessarily before each time it is run. 
+* If the _Experience_ depends on static variables, ensure these are correctly initialized.
+** For example, a listener for the `ExperienceApp.Initialize` event
 
 ### DontDestroyOnLoad
 * Do not call `DontDestroyOnLoad()` anywhere within your scripts.
