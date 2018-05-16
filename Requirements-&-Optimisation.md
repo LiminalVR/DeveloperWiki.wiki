@@ -17,7 +17,7 @@
 
 ## Ensure these Settings are Applied
 
-#### Single Pass Rendering
+#### [Single Pass Rendering](https://docs.unity3d.com/Manual/SinglePassStereoRendering.html)
 `Edit > Project Settings > Player > Android > XR Settings > Stereo Rendering Method = Single Pass (Preview)`
 
 ## Avoid / Do Not Use
