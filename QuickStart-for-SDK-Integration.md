@@ -2,7 +2,9 @@
 <h1>###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
-The _Liminal Platform_ runs experiences that are packaged using a custom file format called _.limapp_. Importing the _Liminal SDK_ will allow you export you to setup your project and export it as a limapp.
+The _Liminal Platform_ runs _Experiences_ that are packaged using a custom file format called _.limapp_. Importing the _Liminal SDK_ will allow you export you to setup your project and export it as a limapp.
+
+The SDK comes with a Demo Scene.
 
 ### Step 1: Create a New Project
 Open Unity and create a new project. 
@@ -84,7 +86,7 @@ This process will generate a .limapp file of your scene.
 
 **Standalone Limapp:** (for running in Unity Editor)
 
-> 1. Switch to the standalone platform through the [build settings](https://docs.unity3d.com/Manual/BuildSettings.html)
+> 1. Switch to the `Standalone Platform` through the [`Build Settings`](https://docs.unity3d.com/Manual/BuildSettings.html)
 > 1. From the menu, select:
 
 	Liminal > Build > Build App (Current Platform)
