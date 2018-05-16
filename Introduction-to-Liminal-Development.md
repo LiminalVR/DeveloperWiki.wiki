@@ -10,7 +10,7 @@ Liminal supports multiple VR platforms. We currently support GearVR (including O
 
 ### Development
 
-_Experiences_ are created using the [Unity](http://unity3d.com) game engine. Development of an _Experience_ is very similar to a standalone Unity application, most art assets and scripts will work just fine with the Liminal SDK, [though there are a few restrictions](https://github.com/LiminalVR/DeveloperWiki/wiki/Requirements-&-Optimisation). During development, you can edit and run your scene in the Unity Editor in the normal way. When you are ready to share your _Experience_ with other users, the tools in the _Liminal SDK_ allow you to package your scene into a _.limapp_ file that can be uploaded to the _Liminal API_.
+_Experiences_ are created using the [Unity](http://unity3d.com) game engine. Development of an _Experience_ is very similar to a standalone Unity application, most art assets and scripts will work just fine with the _Liminal SDK_, [though there are a few restrictions](https://github.com/LiminalVR/DeveloperWiki/wiki/Requirements-&-Optimisation). During development, you can edit and run your scene in the Unity Editor in the normal way. When you are ready to share your _Experience_ with other users, the tools in the _Liminal SDK_ allow you to package your scene into a _.limapp_ file that can be uploaded to the _Liminal API_.
 
 ### VRAvatar
 
