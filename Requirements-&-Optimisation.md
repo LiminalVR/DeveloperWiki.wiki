@@ -49,7 +49,7 @@
 ### Static Variables
 * These will be initialised the first time the experience is loaded, but not necessarily before each time it is run. 
 * If the _Experience_ depends on static variables, ensure these are correctly initialized.
-** For example, a listener for the `ExperienceApp.Initialize` event
+  * For example, a listener for the `ExperienceApp.Initialize` event
 
 ### DontDestroyOnLoad
 * Do not call `[DontDestroyOnLoad()](https://docs.unity3d.com/ScriptReference/Object.DontDestroyOnLoad.html)` anywhere within your scripts.
