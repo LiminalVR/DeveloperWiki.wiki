@@ -2,6 +2,9 @@
 <h1>###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
+## Demo Scenes
+The SDK comes with Demo Scenes which can be located in your project under `Liminal\Examples\`. Each of the scenes showcases different features of the SDK.
+
 ## Building a Limapp
 
 This process will generate a `.limapp` file of your project for the platform to run.
