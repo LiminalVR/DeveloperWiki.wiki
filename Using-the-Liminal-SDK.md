@@ -47,10 +47,10 @@ The `Liminal.SDK.VR.Input` class allows developers to track input from VR device
 
 ## VR Pointer Input Module : Unity UI Interaction
 Our custom input module allows users to interact with Unity UI elements the same way the mouse does. 
-If it is not working for you, please ensure that the [EventSystem](https://docs.unity3d.com/ScriptReference/EventSystems.EventSystem.html) object has a `VRPointerInputModule` component attached to it.
+If it is not working for you, please ensure that the [`EventSystem`](https://docs.unity3d.com/ScriptReference/EventSystems.EventSystem.html) object has a `VRPointerInputModule` component attached to it.
 
 ## VR Physics Raycaster : 3D Interaction  
-The `VRPhysicsRaycaster` component inside `VRAvatar > Auxiliaries` allows 3D objects to be interactive the same way as Unity UI elements by implementing the [IPointerClickHandler](https://docs.unity3d.com/ScriptReference/EventSystems.IPointerClickHandler.html) interface.
+The `VRPhysicsRaycaster` component inside `VRAvatar > Auxiliaries` allows 3D objects to be interactive the same way as Unity UI elements by implementing the [`IPointerClickHandler`](https://docs.unity3d.com/ScriptReference/EventSystems.IPointerClickHandler.html) interface.
 
 **Important:** The object must have a 3D Collider.
 
@@ -83,11 +83,11 @@ The `GazeInput` component on `VRAvatar` allows VR devices without a controller t
 ## Experience App Initialization
 `ExperienceApp.Initializing` event is raised when `ExperienceApp` is initializing. 
 
-If your [Awake](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) function relies on an object being alive in the scene such as [FindObjectOfType](https://docs.unity3d.com/ScriptReference/Object.FindObjectOfType.html), then you may experience `null references` on our Platform when the _Experience_ begins. 
+If your [`Awake`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) function relies on an object being alive in the scene such as [`FindObjectOfType`](https://docs.unity3d.com/ScriptReference/Object.FindObjectOfType.html), then you may experience `null references` on our Platform when the _Experience_ begins. 
 
-This is due the order of class creation. When the platform unpacks your project, the objects are re-created and [Awake](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) is called. If the object has not been created yet, an error will be thrown before your scene is loaded.
+This is due the order of class creation. When the platform unpacks your project, the objects are re-created and [`Awake`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) is called. If the object has not been created yet, an error will be thrown before your scene is loaded.
 
-**Solution** : Run your [Awake](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) block of code during the initialization phase.
+**Solution** : Run your [`Awake`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) block of code during the initialization phase.
 
     using Liminal.SDK.Core;
     using UnityEngine;
