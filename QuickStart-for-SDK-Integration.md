@@ -2,9 +2,7 @@
 <h1>###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
-The _Liminal Platform_ runs _Experiences_ that are packaged using a custom file format called _.limapp_. Importing the _Liminal SDK_ will allow you export you to setup your project and export it as a limapp.
-
-The SDK comes with a Demo Scene.
+The _Liminal Platform_ runs _Experiences_ that are packaged using a custom file format called _.limapp_. Importing the _Liminal SDK_ will allow you to setup your project and export it as a limapp. 
 
 ### Step 1: Create a New Project
 Open Unity and create a new project. 
