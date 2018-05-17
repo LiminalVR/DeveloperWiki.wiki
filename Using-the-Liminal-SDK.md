@@ -2,6 +2,25 @@
 <h1>###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
+## Building a Limapp
+
+This process will generate a `.limapp` file of your project for the platform to run.
+
+**Important:** Open the console log before building your _Experience_. The build process can take a while, so be patient. Once complete, the log will display that the limapp build process was successful.
+
+**Android Limapp:** (for running on device)
+
+> 1. From the menu, select:
+
+	Liminal > Build > Build App (Android)
+
+**Standalone Limapp:** (for running in Unity Editor)
+
+> 1. Switch to the `Standalone Platform` through the [`Build Settings`](https://docs.unity3d.com/Manual/BuildSettings.html)
+> 1. From the menu, select:
+
+	Liminal > Build > Build App (Current Platform)
+
 ## VR Device Input
 The `Liminal.SDK.VR.Input` class allows developers to track input from VR devices the same way as Unity [Input](https://docs.unity3d.com/ScriptReference/Input.html) class.
 
