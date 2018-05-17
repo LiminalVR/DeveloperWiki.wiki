@@ -78,14 +78,16 @@ The `GazeInput` component on `VRAvatar` allows VR devices without a controller t
 > 2. Remove the controller
 > 3. Add your own model on the `Anchor` object
 
-**Important:** If you are not using a controller in your _Experience_, please remove it to prevent it appearing inside the _Experience_. 
+**Important:** If you are not using a controller in your _Experience_, please remove it to prevent it appearing. 
 
 ## Experience App Initialization
 `ExperienceApp.Initializing` event is raised when `ExperienceApp` is initializing. 
 
-If your [Awake](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) function relies on an object being alive in the scene such as [FindObjectOfType](https://docs.unity3d.com/ScriptReference/Object.FindObjectOfType.html) then you may experience `null references` on our Platform when the _Experience_ begins. This is due the order of class creation. When the platform unpacks your project, the objects are re-created and [Awake](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) is called. If the object has not been created yet, an error will be thrown before your scene is loaded.
+If your [Awake](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) function relies on an object being alive in the scene such as [FindObjectOfType](https://docs.unity3d.com/ScriptReference/Object.FindObjectOfType.html), then you may experience `null references` on our Platform when the _Experience_ begins. 
 
-Solution : Run your [Awake](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) block of code during the initialization phase.
+This is due the order of class creation. When the platform unpacks your project, the objects are re-created and [Awake](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) is called. If the object has not been created yet, an error will be thrown before your scene is loaded.
+
+**Solution** : Run your [Awake](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) block of code during the initialization phase.
 
     using Liminal.SDK.Core;
     using UnityEngine;
