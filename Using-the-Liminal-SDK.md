@@ -3,7 +3,7 @@
 WIKIDOC PDFONLY -->
 
 ## Demo Scenes
-The SDK comes with Demo Scenes which can be located in your project under `Liminal\Examples\`. Each of the scenes showcases different features of the SDK.
+The SDK comes with Demo Scenes which can be located in your project under `Liminal\Examples\`. Each of the scenes showcase different features of the SDK.
 
 ## Building a Limapp
 
@@ -50,7 +50,7 @@ Our custom input module allows users to interact with Unity UI elements the same
 If it is not working for you, please ensure that the [EventSystem](https://docs.unity3d.com/ScriptReference/EventSystems.EventSystem.html) object has a `VRPointerInputModule` component attached to it.
 
 ## VR Physics Raycaster : 3D Interaction  
-The `VRPhysicsRaycaster` component inside `VRAvatar > Auxiliaries` allows 3D objects to be interacted the same way as Unity UI elements by implementing the [IPointerClickHandler](https://docs.unity3d.com/ScriptReference/EventSystems.IPointerClickHandler.html) interface.
+The `VRPhysicsRaycaster` component inside `VRAvatar > Auxiliaries` allows 3D objects to be interactive the same way as Unity UI elements by implementing the [IPointerClickHandler](https://docs.unity3d.com/ScriptReference/EventSystems.IPointerClickHandler.html) interface.
 
 **Important:** The object must have a 3D Collider.
 
@@ -78,14 +78,14 @@ The `GazeInput` component on `VRAvatar` allows VR devices without a controller t
 > 2. Remove the controller
 > 3. Add your own model on the `Anchor` object
 
-**Important:** If you are not using any controllers in your _Experience_, please remove the controllers to prevent it appearing inside the experience. 
+**Important:** If you are not using a controller in your _Experience_, please remove it to prevent it appearing inside the _Experience_. 
 
 ## Experience App Initialization
-`ExperienceApp.Initializing` event is raised when ExperienceApp is initializing. 
+`ExperienceApp.Initializing` event is raised when `ExperienceApp` is initializing. 
 
-If your [Awake](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) function relies on an object being alive in the scene such as [FindObjectOfType](https://docs.unity3d.com/ScriptReference/Object.FindObjectOfType.html) then you may experience `null references` on our platform when the experience begins. This is due the order of class creation, when the platform unpacks your project, the objects is re-created and during this process, [Awake](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) is called so if the object has not been created yet, an error will be thrown before your scene is loaded.
+If your [Awake](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) function relies on an object being alive in the scene such as [FindObjectOfType](https://docs.unity3d.com/ScriptReference/Object.FindObjectOfType.html) then you may experience `null references` on our Platform when the _Experience_ begins. This is due the order of class creation. When the platform unpacks your project, the objects are re-created and [Awake](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) is called. If the object has not been created yet, an error will be thrown before your scene is loaded.
 
-The solution is to run your [Awake](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) block of code during the initialization phase.
+Solution : Run your [Awake](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) block of code during the initialization phase.
 
     using Liminal.SDK.Core;
     using UnityEngine;
