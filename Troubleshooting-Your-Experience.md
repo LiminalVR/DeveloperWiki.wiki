@@ -21,11 +21,8 @@ WIKIDOC PDFONLY -->
     * Ensure you have a backup of the current scene.
 
 * `AssemblyResolutionException: Failed to resolve assembly: 'UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null'`
-  * This is a result of `UnityEngine.dll` not being included in the `.limapp` package
-  * May be caused by a method with a default parameter that references `UnityEngine` 
-    * e.g. `void MyMethod(Space space = Space.Self);`
-  * Methods without default parameters can reference `UnityEngine` types as normal
-    * e.g. `void MyMethod(Space space);`
+  * This is a result of `UnityEngine.dll` not being included in the `.limapp` package. See [method requirements](#methodsrequirement) for more details.
+
 
 * `ReflectionTypeLoadException: The classes in the module cannot be loaded:`
   * May be a result of including a `.DLL` (for example in a plugin) built with an unsupported version of C#
