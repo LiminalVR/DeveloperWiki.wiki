@@ -51,7 +51,7 @@
 ### Methods
 
 #### Unsupported 
-* Do not use a method with a default parameters that references `UnityEngine`
+* Do not use a method with a default parameter that references `UnityEngine`
   * e.g. `void MyMethod(Space space = Space.Self);`
 
 #### Supported
