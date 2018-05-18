@@ -4,7 +4,7 @@ WIKIDOC PDFONLY -->
 
 ## What We're Looking For
 
-Here are some guidelines for creating successful content for the _Liminal_ platform.These guidelines serve in addition to the information in our psychology documentation available at the link below. Access to these documents is given to developers working on creating content. Please contact us to request access.  
+Here are some guidelines for creating successful content for the _Liminal_ platform. These guidelines serve in addition to the information in our psychology documentation available at the link below. Access to these documents is given to developers working on creating content. Please contact us to request access.  
 
 [Liminal Psychology Documentation](http://www.liminalvr.com/psychdocs/) 
 
