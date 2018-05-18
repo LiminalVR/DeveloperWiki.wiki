@@ -2,19 +2,19 @@
 <h1>###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
-## Application Flow
-An _Experience_ begins with unloading our custom file format called `.limapp`. This process is similar to unloading a Unity Scene. All active [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html) [Awake()](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) methods will be called.
+The [QuickStart for SDK Integration](https://github.com/LiminalVR/DeveloperWiki/wiki/QuickStart-for-SDK-Integration) guides you through the process of importing the _Liminal SDK_ and setting up your project
 
-To ensure data from the [`serializable`](https://docs.unity3d.com/ScriptReference/Serializable.html) classes is deserialized correctly, we have to disable the children of `[ExperienceApp]` first and then deserialize the data.
+## ['ExperienceApp'](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.Core.ExperienceApp.html)
+During scene setup a new object named 'ExperienceApp' was placed at the root of the scene, becoming the parent of any existing GameObjects. Any new GameObjects you create should also be created under this root object.
 
-Once the data has been deserialized and the scene is ready to run, the following occurs:
-1. Initialization of the `ExperienceApp`.
-2. Activation of the children in `[ExperienceApp]`.
-3. Begin the `Initializing` event. 
+## The Experience Lifecycle
+When running within the _Liminal App_, an _Experience_ begins with loading the scene from the `.limapp` package. This process is similar to loading a Unity Scene. However the initialization sequence has some important differences.
 
-**Below is a flow chart of the process:**
-
-<img src="images/experience_app_flow.jpg"/>
+1. ['Awake()'](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) will be called in sequence on any active GameObjects. At this point the GameObjects have not yet been deserialized and other GameObjects may not yet be active. **Your `Awake()` methods should not depend on serialized data, or on other objects being active in the scene (e.g. [`FindObjectOfType()`](https://docs.unity3d.com/ScriptReference/Object.FindObjectOfType.html)). **
+1. GameObjects are then disabled with a ['SetActive(false)'](https://docs.unity3d.com/ScriptReference/MonoBehaviour.SetActive.html) call
+1. [`[Serializable]`](https://docs.unity3d.com/ScriptReference/Serializable.html) classes are now deserialized
+1. GameObjects are reenabled with a ['SetActive(true)'](https://docs.unity3d.com/ScriptReference/MonoBehaviour.SetActive.html) call
+1. The [`ExperienceApp.Initializing`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.Core.ExperienceApp.html#Liminal_SDK_Core_ExperienceApp_Initializing) event is fired
 
 ## ExperienceApp.Initializing Event
 `ExperienceApp.Initializing` event is raised when `ExperienceApp` begin initializing. 
