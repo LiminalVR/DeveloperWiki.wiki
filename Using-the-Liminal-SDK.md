@@ -13,7 +13,7 @@ Once the data has been deserialized and the scene is ready to run, we initialize
 
 <img src="images/experience_app_flow.jpg"/>
 
-## Experience App Initialization
+## ExperienceApp.Initializing Event
 `ExperienceApp.Initializing` event is raised when `ExperienceApp` begin initializing. 
 
 **Important:** If your [`Awake`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) function relies on an object being alive in the scene such as [`FindObjectOfType`](https://docs.unity3d.com/ScriptReference/Object.FindObjectOfType.html), then you may experience `null references` on our platform when the _Experience_ begins. 
