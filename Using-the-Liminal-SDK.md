@@ -86,14 +86,14 @@ Pointers use the [`VRPhysicsRaycaster`](https://liminalvr.github.io/DeveloperWik
         }
     }
 
-## Gaze Input
+### Gaze Input
 The [`GazeInput`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Avatars.Extensions.GazeInput.html) component of the `VRAvatar` GameObject allows VR devices without a controller to interact with Unity UI & 3D objects via gaze. You can set the `Hover Duration` field of this component to control how long gaze remains on an object before an event is dispatched. 
 
 The [`GazeInput.ActivationPolicy`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Avatars.Extensions.GazeInput.html#Liminal_SDK_VR_Avatars_Extensions_GazeInput_ActivationPolicy) field defines when gaze input is used. Setting to `Never` disabled gaze input completely, even if no other controller is in use.
 
-## Controller Models
+### Controller Models
 
-### To replace the default controller with your own controller: 
+#### To replace the default controller with your own controller: 
 
 1. Locate the controller from `VRAvatar > PrimaryHand > Anchor > Controller`
 1. Remove the controller
@@ -101,7 +101,7 @@ The [`GazeInput.ActivationPolicy`](https://liminalvr.github.io/DeveloperWiki/SDK
 
 **Important:** If you do not wish a controller to be visible in your _Experience_, remove `VRAvatar > PrimaryHand > Anchor > Controller`
 
-## Building a Limapp
+## Building a Limapp Package
 
 To [submit your _Experience_](https://github.com/LiminalVR/DeveloperWiki/wiki/Submitting-Your-Experience) for publication, you will need to compile it into a `.limapp` package file.
 
