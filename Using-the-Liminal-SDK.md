@@ -8,7 +8,7 @@ The _Experience_ begins with unloading a custom file format called `.limapp`. Th
 Once the data has been deserialized and the scene is ready to run, we initialize the `ExperienceApp`, turn on the children of `[ExperienceApp]` and fire the `Initializing` event. 
 
 **Below is a flow chart of the process:**
-<img src="images/experience_app_flow.jpg" height="250"/>
+<img src="images/experience_app_flow.jpg"/>
 
 ## Experience App Initialization
 `ExperienceApp.Initializing` event is raised when `ExperienceApp` begin initializing. 
