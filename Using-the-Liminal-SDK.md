@@ -3,11 +3,14 @@
 WIKIDOC PDFONLY -->
 
 ## Application Flow
-The _Experience_ begins with unloading a custom file format called `.limapp`. The process is similar to unloading a Unity Scene, all active [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html) [Awake()](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) method will be called as usual.
+An _Experience_ begins with unloading our custom file format called `.limapp`. This process is similar to unloading a Unity Scene. All active [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html) [Awake()](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) methods will be called.
 
-However, the data from [serializable](https://docs.unity3d.com/ScriptReference/Serializable.html) classes may not have been deserialized correctly so we have to disable the children of `[ExperienceApp]` and then deserialize the data.
+However, the data from [serializable](https://docs.unity3d.com/ScriptReference/Serializable.html) classes may not have been deserialized correctly, so we have to disable the children of `[ExperienceApp]` and then deserialize the data.
 
-Once the data has been deserialized and the scene is ready to run, we initialize the `ExperienceApp`, turn on the children of `[ExperienceApp]` and fire the `Initializing` event. 
+Once the data has been deserialized and the scene is ready to run, the following occurs:
+1. Initialization of the `ExperienceApp`.
+2. Activation of the children in `[ExperienceApp]`.
+3. Begin the `Initializing` event. 
 
 **Below is a flow chart of the process:**
 
