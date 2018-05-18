@@ -2,6 +2,39 @@
 <h1>###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
+## Application Flow
+The _Experience_ begins with unloading a custom file format called `.limapp`. The process is similar to unloading a Unity Scene, all active [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html) [Awake()](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) method will be called as usual, however data from [serializable](https://docs.unity3d.com/ScriptReference/Serializable.html) classes may not have been deserialized correctly and so we have to disable the children of `[ExperienceApp]` and deserialize the data.
+
+Once the data has been deserialized and the scene is ready to run, we initialize the `ExperienceApp`, turn on the children of `[ExperienceApp]` and fire the `Initializing` event. 
+
+**Below is a flow chart of the process:**
+<img src="images/experience_app_flow.jpg" height="250"/>
+
+## Experience App Initialization
+`ExperienceApp.Initializing` event is raised when `ExperienceApp` begin initializing. 
+
+**Important:** If your [`Awake`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) function relies on an object being alive in the scene such as [`FindObjectOfType`](https://docs.unity3d.com/ScriptReference/Object.FindObjectOfType.html), then you may experience `null references` on our platform when the _Experience_ begins. 
+
+**Solution** : Run your [`Awake`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) block of code during the initialization phase.
+
+The `Initializing` event can be subscribed to by:
+
+    using Liminal.SDK.Core;
+    using UnityEngine;
+
+    public class ExampleScript : MonoBehaviour
+    {
+        private void Awake()
+        {
+            ExperienceApp.Initializing += Init;
+        }
+
+        private void Init()
+        {
+            //Initialize my class
+        }
+    }
+
 ## Demo Scenes
 The SDK comes with Demo Scenes which can be located in your project under `Liminal\Examples\`. Each of the scenes showcase different features of the SDK.
 
@@ -23,6 +56,8 @@ This process will generate a `.limapp` file of your project for the platform to 
 > 1. From the menu, select:
 
 	Liminal > Build > Build App (Current Platform)
+
+> [insert image]
 
 ## VR Device Input
 The `Liminal.SDK.VR.Input` class allows developers to track input from VR devices the same way as Unity [Input](https://docs.unity3d.com/ScriptReference/Input.html) class.
@@ -79,30 +114,5 @@ The `GazeInput` component on `VRAvatar` allows VR devices without a controller t
 > 3. Add your own model on the `Anchor` object
 
 **Important:** If you are not using a controller in your _Experience_, please remove it to prevent it appearing. 
-
-## Experience App Initialization
-`ExperienceApp.Initializing` event is raised when `ExperienceApp` is initializing. 
-
-If your [`Awake`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) function relies on an object being alive in the scene such as [`FindObjectOfType`](https://docs.unity3d.com/ScriptReference/Object.FindObjectOfType.html), then you may experience `null references` on our Platform when the _Experience_ begins. 
-
-This is due the order of class creation. When the platform unpacks your project, the objects are re-created and [`Awake`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) is called. If the object has not been created yet, an error will be thrown before your scene is loaded.
-
-**Solution** : Run your [`Awake`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) block of code during the initialization phase.
-
-    using Liminal.SDK.Core;
-    using UnityEngine;
-
-    public class ExampleScript : MonoBehaviour
-    {
-        private void Awake()
-        {
-            ExperienceApp.Initializing += Init;
-        }
-
-        private void Init()
-        {
-            //Initialize my class
-        }
-    }
 
 
