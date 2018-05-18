@@ -10,6 +10,10 @@
 ## Minimum FPS
 * _Experiences_ must maintain a framerate of at least 60fps on all supported devices, in line with requirements for the GearVR and Google Daydream platforms.
 
+## Graphics
+* _Experiences_ should support [Single Pass Rendering](https://docs.unity3d.com/Manual/SinglePassStereoRendering.html). Ensure that  
+  `Edit > Project Settings > Player > Android > XR Settings > Stereo Rendering Method` is set to `Single Pass (Preview)`
+
 ## Sound
 * Ensure your sound files have been normalised. This will assist your sound levels in being similar to those within the platform.
 
@@ -17,11 +21,6 @@
 * To end your _Experience_
   1. Add `using Liminal.SDK.Core;`
   2. Then call `ExperienceApp.End();` to end your _Experience_
-
-## Ensure these Settings are Applied
-
-#### [Single Pass Rendering](https://docs.unity3d.com/Manual/SinglePassStereoRendering.html)
-`Edit > Project Settings > Player > Android > XR Settings > Stereo Rendering Method = Single Pass (Preview)`
 
 ## Avoid / Do Not Use
 ### Programming Language
