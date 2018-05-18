@@ -21,7 +21,8 @@ WIKIDOC PDFONLY -->
     * Ensure you have a backup of the current scene.
 
 * `AssemblyResolutionException: Failed to resolve assembly: 'UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null'`
-  * This is a result of `UnityEngine.dll` not being included in the `.limapp` package. See [method requirements](#methodsrequirement) for more details.
+  * This is a result of `UnityEngine.dll` not being included in the `.limapp` package. See [method requirements](https://github.com/LiminalVR/DeveloperWiki/wiki/Requirements-&-Optimisation#methods) for more details. 
+
 
 
 * `ReflectionTypeLoadException: The classes in the module cannot be loaded:`
