@@ -4,26 +4,26 @@ WIKIDOC PDFONLY -->
 
 The [QuickStart for SDK Integration](https://github.com/LiminalVR/DeveloperWiki/wiki/QuickStart-for-SDK-Integration) guides you through the process of importing the _Liminal SDK_ and setting up your project
 
-## ['ExperienceApp'](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.Core.ExperienceApp.html)
+## The Experience Lifecycle
+
+### [ExperienceApp](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.Core.ExperienceApp.html)
 During scene setup a new object named 'ExperienceApp' was placed at the root of the scene, becoming the parent of any existing GameObjects. Any new GameObjects you create should also be created under this root object.
 
-## The Experience Lifecycle
+### How Initialization Works
 When running within the _Liminal App_, an _Experience_ begins with loading the scene from the `.limapp` package. This process is similar to loading a Unity Scene. However the initialization sequence has some important differences.
 
-1. ['Awake()'](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) will be called in sequence on any active GameObjects. At this point the GameObjects have not yet been deserialized and other GameObjects may not yet be active. **Your `Awake()` methods should not depend on serialized data, or on other objects being active in the scene (e.g. [`FindObjectOfType()`](https://docs.unity3d.com/ScriptReference/Object.FindObjectOfType.html)). **
-1. GameObjects are then disabled with a ['SetActive(false)'](https://docs.unity3d.com/ScriptReference/MonoBehaviour.SetActive.html) call
+1. [`Awake()`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) will be called in sequence on any active GameObjects. At this point the GameObjects have not yet been deserialized and other GameObjects may not yet be active. **Your `Awake()` methods should not depend on serialized data, or on other objects being active in the scene (e.g. [`FindObjectOfType()`](https://docs.unity3d.com/ScriptReference/Object.FindObjectOfType.html)).**
+1. GameObjects are then disabled with a [`SetActive(false)`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.SetActive.html) call
 1. [`[Serializable]`](https://docs.unity3d.com/ScriptReference/Serializable.html) classes are now deserialized
-1. GameObjects are reenabled with a ['SetActive(true)'](https://docs.unity3d.com/ScriptReference/MonoBehaviour.SetActive.html) call
+1. GameObjects are reenabled with a [`SetActive(true)`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.SetActive.html) call
 1. The [`ExperienceApp.Initializing`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.Core.ExperienceApp.html#Liminal_SDK_Core_ExperienceApp_Initializing) event is fired
 
-## ExperienceApp.Initializing Event
-`ExperienceApp.Initializing` event is raised when `ExperienceApp` begin initializing. 
+### ExperienceApp.Initializing Event
+[`ExperienceApp.Initializing`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.Core.ExperienceApp.html#Liminal_SDK_Core_ExperienceApp_Initializing) is raised after the `ExperienceApp` finishes initializing. 
 
-**Important:** If your [`Awake`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) function relies on an object being alive in the scene such as [`FindObjectOfType`](https://docs.unity3d.com/ScriptReference/Object.FindObjectOfType.html), then you may experience `null references` on our platform when the _Experience_ begins. 
+**Important:** If your [`Awake()`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) function relies on an object being alive in the scene such as [`FindObjectOfType()`](https://docs.unity3d.com/ScriptReference/Object.FindObjectOfType.html), then you may experience `null` reference issues when the _Experience_ begins. 
 
-**Solution** : Run your [`Awake`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) block of code during the initialization phase.
-
-The `Initializing` event can be subscribed to by:
+**Solution** : Perform any initialization that depends on serialized data or on other GameObjects in a listener to `ExperienceApp.Initializing`. The event can be subscribed to from `Awake()`:
 
     using Liminal.SDK.Core;
     using UnityEngine;
@@ -42,31 +42,12 @@ The `Initializing` event can be subscribed to by:
     }
 
 ## Demo Scenes
-The SDK comes with Demo Scenes which can be located in your project under `Liminal\Examples\`. Each of the scenes showcase different features of the SDK.
+The SDK comes with Demo Scenes which can be located in your project under `Liminal/Examples/`. Each of the scenes showcase different features of the SDK.
 
-## Building a Limapp
+## Input
 
-This process will generate a `.limapp` file of your project for the platform to run.
-
-**Important:** Open the console log before building your _Experience_. The build process can take a while, so be patient. Once complete, the log will display that the limapp build process was successful.
-
-**Android Limapp:** (for running on device)
-
-> 1. From the menu, select:
-
-	Liminal > Build > Build App (Android)
-
-**Standalone Limapp:** (for running in Unity Editor)
-
-> 1. Switch to the `Standalone Platform` through the [`Build Settings`](https://docs.unity3d.com/Manual/BuildSettings.html)
-> 1. From the menu, select:
-
-	Liminal > Build > Build App (Current Platform)
-
-> [insert image]
-
-## VR Device Input
-The `Liminal.SDK.VR.Input` class allows developers to track input from VR devices the same way as Unity [Input](https://docs.unity3d.com/ScriptReference/Input.html) class.
+### VRDevice
+The [`Liminal.SDK.VR.VRDevice`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.VRDevice.html) class allows developers to track input from VR devices in a similar way to Unity's [Input](https://docs.unity3d.com/ScriptReference/Input.html) class. To monitor the active input device e.g. for button presses, use [`VRDevice.Device.PrimaryInputDevice`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.IVRDevice.html#Liminal_SDK_VR_IVRDevice_PrimaryInputDevice).
 
     using Liminal.SDK.VR;
     using Liminal.SDK.VR.Input;
@@ -86,14 +67,13 @@ The `Liminal.SDK.VR.Input` class allows developers to track input from VR device
         }
     }
 
-## VR Pointer Input Module : Unity UI Interaction
-Our custom input module allows users to interact with Unity UI elements the same way the mouse does. 
-If it is not working for you, please ensure that the [`EventSystem`](https://docs.unity3d.com/ScriptReference/EventSystems.EventSystem.html) object has a `VRPointerInputModule` component attached to it.
+### VRPointerInputModule : UI Interaction
+The _Liminal SDK_ uses a custom input module allows users to interact with Unity UI elements the same way the mouse does. If it is not working, please ensure that the [`EventSystem`](https://docs.unity3d.com/ScriptReference/EventSystems.EventSystem.html) has a [`VRPointerInputModule`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.EventSystems.VRPointerInputModule.html) component.
 
-## VR Physics Raycaster : 3D Interaction  
-The `VRPhysicsRaycaster` component inside `VRAvatar > Auxiliaries` allows 3D objects to be interactive the same way as Unity UI elements by implementing the [`IPointerClickHandler`](https://docs.unity3d.com/ScriptReference/EventSystems.IPointerClickHandler.html) interface.
+### VRPhysicsRaycaster : 3D Interaction  
+Pointers use the [`VRPhysicsRaycaster`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.EventSystems.VRPhysicsRaycaster.html) component (found in the scene under `VRAvatar > Auxiliaries` allows 3D objects to become interactive in the same way as Unity UI elements by implementing the [`IPointerClickHandler`](https://docs.unity3d.com/ScriptReference/EventSystems.IPointerClickHandler.html) interface.
 
-**Important:** The object must have a 3D Collider.
+**Important:** The object must have a 3D collider such as [`MeshCollider`](https://docs.unity3d.com/ScriptReference/MeshCollider.html) or [`BoxCollider`](https://docs.unity3d.com/ScriptReference/BoxCollider.html).
 
     using UnityEngine;
     using UnityEngine.EventSystems;
@@ -102,23 +82,41 @@ The `VRPhysicsRaycaster` component inside `VRAvatar > Auxiliaries` allows 3D obj
     {
         public void OnPointerClick(PointerEventData eventData)
         {
-            //This object has been clicked on
+            Debug.Log("The object has been clicked");
         }
     }
 
 ## Gaze Input
-The `GazeInput` component on `VRAvatar` allows VR devices without a controller to interact with Unity UI & 3D objects via gaze. You can set the `activation duration` and the `activation policy`. 
+The [`GazeInput`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Avatars.Extensions.GazeInput.html) component of the `VRAvatar` GameObject allows VR devices without a controller to interact with Unity UI & 3D objects via gaze. You can set the `Hover Duration` field of this component to control how long gaze remains on an object before an event is dispatched. 
 
-**Important:** If you are not using any gaze functionality in your _Experience_, please set the gaze input `activation policy` to `never` to avoid an active gaze pointer. 
+The [`GazeInput.ActivationPolicy`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Avatars.Extensions.GazeInput.html#Liminal_SDK_VR_Avatars_Extensions_GazeInput_ActivationPolicy) field defines when gaze input is used. Setting to `Never` disabled gaze input completely, even if no other controller is in use.
 
-## Controller Visuals
+## Controller Models
 
-#### To replace the default controller with your own controller: 
+### To replace the default controller with your own controller: 
 
-> 1. Locate the controller from `VRAvatar > PrimaryHand > Anchor > Controller`
-> 2. Remove the controller
-> 3. Add your own model on the `Anchor` object
+1. Locate the controller from `VRAvatar > PrimaryHand > Anchor > Controller`
+1. Remove the controller
+1. Add your own model on the `Anchor` object
 
-**Important:** If you are not using a controller in your _Experience_, please remove it to prevent it appearing. 
+**Important:** If you do not wish a controller to be visible in your _Experience_, remove `VRAvatar > PrimaryHand > Anchor > Controller`
 
+## Building a Limapp
+
+To [submit your _Experience_](https://github.com/LiminalVR/DeveloperWiki/wiki/Submitting-Your-Experience) for publication, you will need to compile it into a `.limapp` package file.
+
+**Important:** Open the console log before building your _Experience_. The build process can take a while, so be patient. Once complete, the log will display that the limapp build process was successful.
+
+**Android Limapp:** (for running on device)
+
+> 1. From the menu, select:
+
+	Liminal > Build > Build App (Android)
+
+**Standalone Limapp:** (for running in Unity Editor)
+
+> 1. Switch to the `Standalone Platform` through the [`Build Settings`](https://docs.unity3d.com/Manual/BuildSettings.html)
+> 1. From the menu, select:
+
+	Liminal > Build > Build App (Current Platform)
 
