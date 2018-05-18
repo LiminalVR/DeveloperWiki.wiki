@@ -47,6 +47,17 @@
 * Data may be lost during instantiation if the object is not in the scene.
 * [`[Serializable]`](https://docs.unity3d.com/ScriptReference/Serializable.html) classes that reference a scriptable object need the scriptable object to have the [`[PreferBinarySerialization]`](https://docs.unity3d.com/ScriptReference/PreferBinarySerialization.html) attribute
 
+<a name="methodsrequirement"></a>
+### Methods
+
+#### Unsupported 
+* Do not use a method with a default parameters that references `UnityEngine`
+  * e.g. `void MyMethod(Space space = Space.Self);`
+
+#### Supported
+* Methods without default parameters can reference `UnityEngine` types as normal
+    * e.g. `void MyMethod(Space space);`
+
 ### Static Variables
 * These will be initialised the first time the _Experience_ is loaded, but not necessarily before each time it is run. 
 * If the _Experience_ depends on static variables, ensure these are correctly initialized.
