@@ -15,7 +15,7 @@ WIKIDOC CONFIG -->
 <html>
  <head>
   <STYLE type='text/css'>
-	html { font-family: Verdana, Geneva, sans-serif; font-size: 13px; }
+	html { font-family: Helvetica Neue, Helvetica, sans-serif; font-size: 13px; }
 	.covertitle { padding-top: 40%; text-align: right; font-size: 40px; }
 	.coverimage { float: right; }
 	.coverinfo { font-size: 20px; padding-top: 20%; }
@@ -26,6 +26,7 @@ WIKIDOC CONFIG -->
 	table tr:first-child { background-color: #ddd; }
 	table td { font-family: Verdana,Geneva,sans-serif; font-size: 8pt; vertical-align: top; padding: 5px; }
 
+	body {font-size: 16px; }
 	h1 { page-break-before: always; font-size: 26.6px; }
 	h2 { margin-top: 3ex; font-size: 20px; }
 	h3 { margin-top: 3ex; 13.3px}
