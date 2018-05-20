@@ -71,7 +71,7 @@ The [`Liminal.SDK.VR.VRDevice`](https://liminalvr.github.io/DeveloperWiki/SDK/ap
 The _Liminal SDK_ uses a custom input module allows users to interact with Unity UI elements the same way the mouse does. If it is not working, please ensure that the [`EventSystem`](https://docs.unity3d.com/ScriptReference/EventSystems.EventSystem.html) has a [`VRPointerInputModule`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.EventSystems.VRPointerInputModule.html) component.
 
 ### VRPhysicsRaycaster : 3D Interaction  
-Pointers use the [`VRPhysicsRaycaster`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.EventSystems.VRPhysicsRaycaster.html) component (found in the scene under `VRAvatar > Auxiliaries` allows 3D objects to become interactive in the same way as Unity UI elements by implementing the [`IPointerClickHandler`](https://docs.unity3d.com/ScriptReference/EventSystems.IPointerClickHandler.html) interface.
+Pointers use the [`VRPhysicsRaycaster`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.EventSystems.VRPhysicsRaycaster.html) component (found in the scene under `VRAvatar > Auxiliaries`) allows 3D objects to become interactive in the same way as Unity UI elements by implementing the [`IPointerClickHandler`](https://docs.unity3d.com/ScriptReference/EventSystems.IPointerClickHandler.html) interface.
 
 **Important:** The object must have a 3D collider such as [`MeshCollider`](https://docs.unity3d.com/ScriptReference/MeshCollider.html) or [`BoxCollider`](https://docs.unity3d.com/ScriptReference/BoxCollider.html).
 
