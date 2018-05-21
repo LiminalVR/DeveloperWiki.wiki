@@ -17,6 +17,9 @@
 ## Sound
 * Ensure your sound files have been normalised. This will assist your sound levels in being similar to those within the platform.
 
+## Controllers
+* While your _Experience_ is running, users can press the back button to exit the experience and return to the _Liminal App_. This is handled automatically by the _Liminal SDK_. Your _Experience_ should therefore not attempt to respond to [`VRButton.Back`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Input.VRButton.html#Liminal_SDK_VR_Input_VRButton_Back).
+
 ## Ending Your _Experience_
 * To end your _Experience_
   1. Add `using Liminal.SDK.Core;`
@@ -96,3 +99,10 @@ We highly encourage all users to have some form of screen transition for the end
 **[Squeezing Performance out of your Unity Gear VR Game](https://developer.oculus.com/blog/squeezing-performance-out-of-your-unity-gear-vr-game/)** _by Oculus_ (12th May 2015))
 
 **[Unity: Android Optimisation Guide](https://medium.com/ironequal/android-optimization-with-unity-3504b34f00b0)** _by IronEqual_ (18th August 2017)
+
+## Controllers
+* The _Liminal App_ and _Liminal SDK_ support all input devices commonly in use across the supported VR platforms, including GearVR headsets that don't have a separate handheld controller. Your experience should be designed to work well for users with and without a handheld controller.
+* Not all controllers feature all of the input methods available through the _Liminal SDK_. Your experience should be designed to work well using just the buttons shared by all input devices. These are:
+  * [`VRButton.One`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Input.VRButton.html#Liminal_SDK_VR_Input_VRButton_One)
+  * The D-Pad buttons: [`VRButton.DPadUp`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Input.VRButton.html#Liminal_SDK_VR_Input_VRButton_DPadUp), [`VRButton.DPadDown`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Input.VRButton.html#Liminal_SDK_VR_Input_VRButton_DPadDown), [`VRButton.DPadLeft`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Input.VRButton.html#Liminal_SDK_VR_Input_VRButton_DPadLeft) & [`VRButton.DPadRight`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Input.VRButton.html#Liminal_SDK_VR_Input_VRButton_DPadRight)
+* Other [VRButton](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Input.VRButton.html) values such as [`VRButton.Trigger`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Input.VRButton.html#Liminal_SDK_VR_Input_VRButton_Trigger) and [`VRButton.Touch`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Input.VRButton.html#Liminal_SDK_VR_Input_VRButton_Touch) can be used for non-essential functionality.
