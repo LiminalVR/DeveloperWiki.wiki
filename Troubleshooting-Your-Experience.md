@@ -10,6 +10,11 @@ WIKIDOC PDFONLY -->
     * Move the reference into a component that doesn't use [`[Serializable]`](https://docs.unity3d.com/ScriptReference/Serializable.html)
     * Create the reference at runtime
 
+* Wrong or empty scene shown instead of Experience scene
+  * This is normally due to more than one scene being marked for inclusion. Open the Experience scene in Unity then select `Liminal -> Build -> Setup App Scene`
+    * This option may modify your scene structure.
+    * Ensure you have a backup of the current scene.
+
 ## .limapp Build Errors
 
 * `AssetBundle not set / Input Error:`
