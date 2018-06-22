@@ -12,8 +12,7 @@ WIKIDOC PDFONLY -->
 
 * Wrong or empty scene shown instead of Experience scene
   * This is normally due to more than one scene being marked for inclusion. Open the Experience scene in Unity then select `Liminal -> Build -> Setup App Scene`
-    * This option may modify your scene structure.
-    * Ensure you have a backup of the current scene.
+    * This option may modify your scene structure, ensure you have a backup
 
 ## .limapp Build Errors
 
@@ -22,8 +21,7 @@ WIKIDOC PDFONLY -->
   * Try running `Liminal -> Build -> Setup App Scene`.
 * Unable to build specific scenes
   * Open the scene you want to build and select `Liminal -> Build -> Setup App Scene`
-    * This option may modify your scene structure.
-    * Ensure you have a backup of the current scene.
+    * This option may modify your scene structure, ensure you have a backup
 
 * `AssemblyResolutionException: Failed to resolve assembly: 'UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null'`
   * This is a result of `UnityEngine.dll` not being included in the `.limapp` package. See [method requirements](https://github.com/LiminalVR/DeveloperWiki/wiki/Requirements-&-Optimisation#methods) for more details. 
