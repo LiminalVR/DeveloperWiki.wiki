@@ -21,6 +21,7 @@ Apply the following settings:
 > 1. `Edit > Project Settings > Player`
 > 2. Expand the `XR Settings` panel and check the `Virtual Reality Supported` checkbox.
 > 3. Under `Virtual Reality SDKs` add Oculus then Daydream.
+> 4. Set `Stereo Rendering Method` to Singe Pass (Preview)
 <img src="images/vrsdk.png" height="80"/>
 
 **Important:** Make sure Oculus SDK is above DayDream on the list, as Unity selects which SDK to use based on the order.
