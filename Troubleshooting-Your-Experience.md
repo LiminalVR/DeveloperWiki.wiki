@@ -29,7 +29,9 @@ WIKIDOC PDFONLY -->
 
 
 * `ReflectionTypeLoadException: The classes in the module cannot be loaded:`
-  * May be a result of including a `.DLL` (for example in a plugin) built with an unsupported version of C#
+  * The limapp was built with an unsupported version of C#. We currently only support `Scripting Runtime version (.NET 3.5)`. We do not support `.NET 4.6`.
+  * Your .DLL may be using .NET 4.6 which we do not support.
+
 * For general issues involving `Assemblies/.DLLs`, the `Liminal -> Build -> List Included Assembly` tool provides a way to see which Assemblies will be included in the `.limapp`.
 
 ## Initialisation
