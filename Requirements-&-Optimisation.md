@@ -1,7 +1,8 @@
 # Requirements
 
-## Supported Unity Version
+## Supported Unity and .NET Versions
 * The only version of Unity we currently support is [2017.2.0p4](https://unity3d.com/unity/qa/patch-releases/2017.2.0p4)
+* The only Scripting Runtime we currently support is _.NET 3.5_
 
 ## Single Scene
 * _Experiences_ should consist of a single Unity scene. 
