@@ -80,6 +80,14 @@ You must own the rights to all the content within your submitted _Experience_ or
 
 # Recommendations
 
+## Project Settings
+We recommend you to use the same Project Settings as our platform to ensure your Experience would have the same result during internal testing and on our platform. 
+
+> [Project Settings Image](https://drive.google.com/open?id=1WPsjIDkVnUG_qcnG5HGQdv9PG-E64e5Y)
+
+**Alternatively, you can import out Project Settings and save some time.**
+> [Project Settings Files](https://drive.google.com/file/d/1L-niOtSX99G67HpxI7tHz8Wv_YNqaPz7/view?usp=sharing)
+
 ## Ending Your Experience
 We highly encourage all users to have some form of screen transition for the end of their _Experience_.
 
