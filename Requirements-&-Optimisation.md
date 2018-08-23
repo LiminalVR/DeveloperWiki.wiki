@@ -36,6 +36,9 @@
 * For example, [`Time.timeScale`](https://docs.unity3d.com/ScriptReference/Time-timeScale.html). It should always be left at the default value of 1.
 * Other examples include [`QualitySettings`](https://docs.unity3d.com/ScriptReference/QualitySettings.html), [`Graphics`](https://docs.unity3d.com/ScriptReference/Graphics.html) etc.
 
+### Tags & Layers
+* Do not use [tags](https://docs.unity3d.com/Manual/Tags.html) or [layers](https://docs.unity3d.com/Manual/Layers.html)
+
 ### Unsupported Plugins
 * Plugins can be used as normal, but imported scripts must comply with these requirements in the same way as your own scripts. 
 * When choosing whether to use a plugin, review its code as well as its terms and conditions carefully.
