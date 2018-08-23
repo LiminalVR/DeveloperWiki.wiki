@@ -10,7 +10,7 @@
 
 ## Framerate
 * _Experiences_ must maintain a **minimum** framerate of at least **60fps** on all supported devices, in line with requirements for the GearVR and Google Daydream platforms.
-* Do not make your _Experience_ framerate dependent, as `Application.targetFrameRate` does not work in VR. Build you _Experience_ to be independent of framerate.
+* Do not make your _Experience_ framerate dependent, as [`Application.targetFrameRate`](https://docs.unity3d.com/ScriptReference/Application-targetFrameRate.html) does not work in VR. Build you _Experience_ to be independent of framerate.
 
 ## Graphics
 * _Experiences_ should support [Single Pass Rendering](https://docs.unity3d.com/Manual/SinglePassStereoRendering.html). Ensure that  
