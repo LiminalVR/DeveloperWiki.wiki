@@ -37,7 +37,7 @@
 * Other examples include [`QualitySettings`](https://docs.unity3d.com/ScriptReference/QualitySettings.html), [`Graphics`](https://docs.unity3d.com/ScriptReference/Graphics.html) etc.
 
 ### Tags & Layers
-* Do not use [tags](https://docs.unity3d.com/Manual/Tags.html) or [layers](https://docs.unity3d.com/Manual/Layers.html)
+* Do not use [tags](https://docs.unity3d.com/Manual/Tags.html) or [layers](https://docs.unity3d.com/Manual/Layers.html), as these references are not carried through in a `limapp`.
 
 ### Unsupported Plugins
 * Plugins can be used as normal, but imported scripts must comply with these requirements in the same way as your own scripts. 
