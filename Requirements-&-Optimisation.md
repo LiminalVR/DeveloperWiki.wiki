@@ -29,6 +29,9 @@
 
 ## VRAvatar
 Be careful when using the VRAvatar, as moving the incorrect components can result in the components losing their synchronization with one another.
+### Musts
+* `Head` rotation must be `(0,0,0)`
+* `Eyes` rotation and position must be `(0,0,0)`
 ### Moving Player
 * To move the player, move `VRAvatar`
 ### Adjust Height
