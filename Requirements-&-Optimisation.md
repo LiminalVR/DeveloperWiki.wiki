@@ -8,6 +8,13 @@
 * _Experiences_ should consist of a single Unity scene. 
 * Only this scene will be included in the _.limapp_ package and attempting to load other scenes from your Unity project will not succeed.
 
+## Calls You Cannot Make
+Do not call at any time:
+* [`Application.Quit()`](https://docs.unity3d.com/ScriptReference/Application.Quit.html)
+* ['SceneManager.LoadScene()'](https://docs.unity3d.com/ScriptReference/SceneManagement.SceneManager.LoadScene.html)
+* Any that require a network connection.
+
+
 ## Framerate
 * _Experiences_ must maintain a **minimum** framerate of at least **60fps** on all supported devices, in line with requirements for the GearVR and Google Daydream platforms.
 * Do not make your _Experience_ framerate dependent, as [`Application.targetFrameRate`](https://docs.unity3d.com/ScriptReference/Application-targetFrameRate.html) does not work in VR. Build you _Experience_ to be independent of framerate.
