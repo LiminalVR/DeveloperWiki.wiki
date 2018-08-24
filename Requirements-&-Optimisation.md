@@ -4,7 +4,7 @@
 * The only version of Unity we currently support is [2017.2.0p4](https://unity3d.com/unity/qa/patch-releases/2017.2.0p4)
 * The only [Scripting Runtime](https://docs.unity3d.com/Manual/ScriptingRuntimeUpgrade.html) we currently support is _.NET 3.5_ running on _Mono_ as the Scripting Backend.
 
-### Programming Language
+## Programming Language
 * _Liminal SDK_ is intended for use with C# scripts. Scripts written in UnityScript/JavaScript and Boo are not supported.
 
 ## Single Scene
@@ -18,14 +18,14 @@ Do not call at any time:
 * [`DontDestroyOnLoad()`](https://docs.unity3d.com/ScriptReference/Object.DontDestroyOnLoad.html)
 * Any that require a network connection.
 
-### Global State
+## Global State
 * Do not change Unity's global state from within your scripts
 * For example, [`Time.timeScale`](https://docs.unity3d.com/ScriptReference/Time-timeScale.html). It should always be left at the default value of 1.
 * Other examples include [`QualitySettings`](https://docs.unity3d.com/ScriptReference/QualitySettings.html), [`Graphics`](https://docs.unity3d.com/ScriptReference/Graphics.html) etc.
 
 ## Framerate
 * _Experiences_ must maintain a **minimum** framerate of at least **60fps** on all supported devices, in line with requirements for the GearVR and Google Daydream platforms.
-* Do not make your _Experience_ framerate dependent, as [`Application.targetFrameRate`](https://docs.unity3d.com/ScriptReference/Application-targetFrameRate.html) does not work in VR. Build you _Experience_ to be independent of framerate.
+* Do not make your _Experience_ framerate dependent, as [`Application.targetFrameRate`](https://docs.unity3d.com/ScriptReference/Application-targetFrameRate.html) does not work in VR. Build your _Experience_ to be independent of framerate.
 
 ## Graphics
 * _Experiences_ must support [Single Pass Rendering](https://docs.unity3d.com/Manual/SinglePassStereoRendering.html). Ensure that  
@@ -70,40 +70,40 @@ Be careful when using the VRAvatar, as moving the incorrect components can resul
 
       `fader.FadeTo(Color fadeColor, float fadeDuration);`
 
-## Avoid
+# Avoid
 
-### Tags & Layers
+## Tags & Layers
 * Do not use [tags](https://docs.unity3d.com/Manual/Tags.html) unless they are assigned at runtime.
 * It is not recommended to rely on [layers](https://docs.unity3d.com/Manual/Layers.html), as layers other than the deault ones are not carried through in a `limapp` and will returns null references. If you use layers, make sure to refer to their number and not their string name.
 
-### Unsupported Plugins
+## Unsupported Plugins
 * Plugins can be used as normal, but imported scripts must comply with these requirements in the same way as your own scripts. 
 * When choosing whether to use a plugin, review its code as well as its terms and conditions carefully.
 
-#### Licensing
+### Licensing
 * We discourage using licensed plugins.
 
-#### Known Incompatibility
+### Known Incompatibility
 * `Curvy`
 * `Postprocessing`
 
-### [Serializable] Classes
+## [Serializable] Classes
 * These classes need to have a constructor without an argument if they use constructors.
 * Data may be lost during instantiation if the object is not in the scene.
 * [`[Serializable]`](https://docs.unity3d.com/ScriptReference/Serializable.html) classes that reference a scriptable object need the scriptable object to have the [`[PreferBinarySerialization]`](https://docs.unity3d.com/ScriptReference/PreferBinarySerialization.html) attribute
 
 <a name="methodsrequirement"></a>
-### Methods
+## Methods
 
-#### Unsupported 
+### Unsupported 
 * Do not use a method with a default parameter that references `UnityEngine`
   * e.g. `void MyMethod(Space space = Space.Self);`
 
-#### Supported
+### Supported
 * Methods without default parameters can reference `UnityEngine` types as normal
     * e.g. `void MyMethod(Space space);`
 
-### Static Variables
+## Static Variables
 * These will be initialised the first time the _Experience_ is loaded, but not necessarily before each time it is run. 
 * If the _Experience_ depends on static variables, ensure these are correctly initialized.
   * For example, a listener for the `ExperienceApp.Initialize` event
