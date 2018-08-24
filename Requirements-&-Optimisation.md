@@ -27,6 +27,15 @@
   * The D-Pad buttons: [`VRButton.DPadUp`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Input.VRButton.html#Liminal_SDK_VR_Input_VRButton_DPadUp), [`VRButton.DPadDown`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Input.VRButton.html#Liminal_SDK_VR_Input_VRButton_DPadDown), [`VRButton.DPadLeft`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Input.VRButton.html#Liminal_SDK_VR_Input_VRButton_DPadLeft) & [`VRButton.DPadRight`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Input.VRButton.html#Liminal_SDK_VR_Input_VRButton_DPadRight)
 * Other [VRButton](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Input.VRButton.html) values such as [`VRButton.Trigger`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Input.VRButton.html#Liminal_SDK_VR_Input_VRButton_Trigger) and [`VRButton.Touch`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.Input.VRButton.html#Liminal_SDK_VR_Input_VRButton_Touch) can be used for non-essential functionality.
 
+## VRAvatar
+Be careful when using the VRAvatar, as moving the incorrect components can result in the components losing their synchronization with one another.
+### Moving Player
+* To move the player, move `VRAvatar`
+### Adjust Height
+* To adjust the height of the player, you can move the `VRAvatar` or the `Head` (only Y Axis)
+### Player-Facing Direction
+* Never adjust the head rotation. Instead, adjust the `VRAvatar` rotation to alter the player's facing direction. This is due to the controller needing to also face the same direction as the player.
+
 ## Ending Your _Experience_
 * To end your _Experience_
   1. Add `using Liminal.SDK.Core;`
@@ -42,7 +51,8 @@
 * Other examples include [`QualitySettings`](https://docs.unity3d.com/ScriptReference/QualitySettings.html), [`Graphics`](https://docs.unity3d.com/ScriptReference/Graphics.html) etc.
 
 ### Tags & Layers
-* Do not use [tags](https://docs.unity3d.com/Manual/Tags.html) or [layers](https://docs.unity3d.com/Manual/Layers.html), as these references are not carried through in a `limapp` and will returns null references.
+* Do not use [tags](https://docs.unity3d.com/Manual/Tags.html) unless they are assigned at runtime.
+* It is not recommended to rely on [layers](https://docs.unity3d.com/Manual/Layers.html), as layers other than the deault ones are not carried through in a `limapp` and will returns null references. If you use layers, make sure to refer to their number and not their string name.
 
 ### Unsupported Plugins
 * Plugins can be used as normal, but imported scripts must comply with these requirements in the same way as your own scripts. 
