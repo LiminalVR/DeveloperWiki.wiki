@@ -2,21 +2,21 @@
 <h1>###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
-The [QuickStart for SDK Integration](https://github.com/LiminalVR/DeveloperWiki/wiki/QuickStart-for-SDK-Integration) guides you through the process of importing the _Liminal SDK_ and setting up your project
+The [QuickStart for SDK Integration](https://github.com/LiminalVR/DeveloperWiki/wiki/QuickStart-for-SDK-Integration) guides you through the process of importing the _Liminal SDK_ and setting up your project.
 
 ## The Experience Lifecycle
 
 ### [ExperienceApp](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.Core.ExperienceApp.html)
-* During scene setup a new object named 'ExperienceApp' is created at the root of the scene. This becomes the parent of any existing GameObjects with the scene. 
+* During scene setup a new object named 'ExperienceApp' is created at the root of the scene. This becomes the parent of any existing GameObjects within the scene. 
 * If you create any new GameObjects after this process, they should also be parented under the 'ExperienceApp' root object.
 
 ### How Initialization Works
-When running within the _Liminal App_, an _Experience_ begins with loading the scene from the `.limapp` package. This process is similar to loading a Unity Scene. However the initialization sequence has some important differences.
+When running within the _Liminal App_, an _Experience_ begins with loading the scene from the `.limapp` package. This process is similar to loading a Unity Scene. However the initialization sequence has some key differences.
 
-1. [`Awake()`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) will be called in sequence on any active GameObjects. At this point the GameObjects have not yet been deserialized and other GameObjects may not yet be active. **Your `Awake()` methods should not depend on serialized data, or on other objects being active in the scene (e.g. [`FindObjectOfType()`](https://docs.unity3d.com/ScriptReference/Object.FindObjectOfType.html)).**
+1. [`Awake()`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) will be called in sequence on any active GameObjects. At this point the GameObjects have not yet been deserialized and other GameObjects may not yet be active. **Your `Awake()` methods should not depend on serialized data or on other objects being active in the scene (e.g. [`FindObjectOfType()`](https://docs.unity3d.com/ScriptReference/Object.FindObjectOfType.html)).**
 1. GameObjects are then disabled with a [`SetActive(false)`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.SetActive.html) call
 1. [`[Serializable]`](https://docs.unity3d.com/ScriptReference/Serializable.html) classes are now deserialized
-1. GameObjects are reenabled with a [`SetActive(true)`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.SetActive.html) call
+1. GameObjects are re-enabled with a [`SetActive(true)`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.SetActive.html) call
 1. The [`ExperienceApp.Initializing`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.Core.ExperienceApp.html#Liminal_SDK_Core_ExperienceApp_Initializing) event is fired
 
 ### ExperienceApp.Initializing Event
@@ -69,10 +69,10 @@ The [`Liminal.SDK.VR.VRDevice`](https://liminalvr.github.io/DeveloperWiki/SDK/ap
     }
 
 ### VRPointerInputModule : UI Interaction
-The _Liminal SDK_ uses a custom input module allows users to interact with Unity UI elements the same way the mouse does. If it is not working, please ensure that the [`EventSystem`](https://docs.unity3d.com/ScriptReference/EventSystems.EventSystem.html) has a [`VRPointerInputModule`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.EventSystems.VRPointerInputModule.html) component.
+The _Liminal SDK_ uses a custom input module that allows users to interact with Unity UI elements the same way the mouse does. If it is not working, please ensure that the [`EventSystem`](https://docs.unity3d.com/ScriptReference/EventSystems.EventSystem.html) has a [`VRPointerInputModule`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.EventSystems.VRPointerInputModule.html) component.
 
 ### VRPhysicsRaycaster : 3D Interaction  
-Pointers use the [`VRPhysicsRaycaster`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.EventSystems.VRPhysicsRaycaster.html) component (found in the scene under `VRAvatar > Auxiliaries`) allows 3D objects to become interactive in the same way as Unity UI elements by implementing the [`IPointerClickHandler`](https://docs.unity3d.com/ScriptReference/EventSystems.IPointerClickHandler.html) interface.
+Pointers use the [`VRPhysicsRaycaster`](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.VR.EventSystems.VRPhysicsRaycaster.html) component (found in the scene under `VRAvatar > Auxiliaries`). This allows 3D objects to become interactive in the same way as Unity UI elements by implementing the [`IPointerClickHandler`](https://docs.unity3d.com/ScriptReference/EventSystems.IPointerClickHandler.html) interface.
 
 **Important:** The object must have a 3D collider such as [`MeshCollider`](https://docs.unity3d.com/ScriptReference/MeshCollider.html) or [`BoxCollider`](https://docs.unity3d.com/ScriptReference/BoxCollider.html).
 
