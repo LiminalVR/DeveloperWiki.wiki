@@ -8,7 +8,7 @@ The [QuickStart for SDK Integration](https://github.com/LiminalVR/DeveloperWiki/
 
 ### [ExperienceApp](https://liminalvr.github.io/DeveloperWiki/SDK/api/Liminal.SDK.Core.ExperienceApp.html)
 * During scene setup a new object named 'ExperienceApp' is created at the root of the scene. This becomes the parent of any existing GameObjects with the scene. 
-* If you create any new GameObjects and this process, they should also be parented under the 'ExperienceApp' root object.
+* If you create any new GameObjects after this process, they should also be parented under the 'ExperienceApp' root object.
 
 ### How Initialization Works
 When running within the _Liminal App_, an _Experience_ begins with loading the scene from the `.limapp` package. This process is similar to loading a Unity Scene. However the initialization sequence has some important differences.
