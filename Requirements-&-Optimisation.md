@@ -4,6 +4,9 @@
 * The only version of Unity we currently support is [2017.2.0p4](https://unity3d.com/unity/qa/patch-releases/2017.2.0p4)
 * The only [Scripting Runtime](https://docs.unity3d.com/Manual/ScriptingRuntimeUpgrade.html) we currently support is _.NET 3.5_ running on _Mono_ as the Scripting Backend.
 
+### Programming Language
+* _Liminal SDK_ is intended for use with C# scripts. Scripts written in UnityScript/JavaScript and Boo are not supported.
+
 ## Single Scene
 * _Experiences_ should consist of a single Unity scene. 
 * Only this scene will be included in the _.limapp_ package and attempting to load other scenes from your Unity project will not succeed.
@@ -15,6 +18,10 @@ Do not call at any time:
 * [`DontDestroyOnLoad()`](https://docs.unity3d.com/ScriptReference/Object.DontDestroyOnLoad.html)
 * Any that require a network connection.
 
+### Global State
+* Do not change Unity's global state from within your scripts
+* For example, [`Time.timeScale`](https://docs.unity3d.com/ScriptReference/Time-timeScale.html). It should always be left at the default value of 1.
+* Other examples include [`QualitySettings`](https://docs.unity3d.com/ScriptReference/QualitySettings.html), [`Graphics`](https://docs.unity3d.com/ScriptReference/Graphics.html) etc.
 
 ## Framerate
 * _Experiences_ must maintain a **minimum** framerate of at least **60fps** on all supported devices, in line with requirements for the GearVR and Google Daydream platforms.
@@ -63,14 +70,7 @@ Be careful when using the VRAvatar, as moving the incorrect components can resul
 
       `fader.FadeTo(Color fadeColor, float fadeDuration);`
 
-## Avoid / Do Not Use
-### Programming Language
-* _Liminal SDK_ is intended for use with C# scripts. Scripts written in UnityScript/JavaScript and Boo are not supported.
-
-### Global State
-* Do not change Unity's global state from within your scripts
-* For example, [`Time.timeScale`](https://docs.unity3d.com/ScriptReference/Time-timeScale.html). It should always be left at the default value of 1.
-* Other examples include [`QualitySettings`](https://docs.unity3d.com/ScriptReference/QualitySettings.html), [`Graphics`](https://docs.unity3d.com/ScriptReference/Graphics.html) etc.
+## Avoid
 
 ### Tags & Layers
 * Do not use [tags](https://docs.unity3d.com/Manual/Tags.html) unless they are assigned at runtime.
