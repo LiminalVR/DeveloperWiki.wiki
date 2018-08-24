@@ -12,6 +12,7 @@
 Do not call at any time:
 * [`Application.Quit()`](https://docs.unity3d.com/ScriptReference/Application.Quit.html)
 * [`SceneManager.LoadScene()`](https://docs.unity3d.com/ScriptReference/SceneManagement.SceneManager.LoadScene.html)
+* [`DontDestroyOnLoad()`](https://docs.unity3d.com/ScriptReference/Object.DontDestroyOnLoad.html)
 * Any that require a network connection.
 
 
@@ -106,9 +107,6 @@ Be careful when using the VRAvatar, as moving the incorrect components can resul
 * These will be initialised the first time the _Experience_ is loaded, but not necessarily before each time it is run. 
 * If the _Experience_ depends on static variables, ensure these are correctly initialized.
   * For example, a listener for the `ExperienceApp.Initialize` event
-
-### DontDestroyOnLoad
-* Do not call [`DontDestroyOnLoad()`](https://docs.unity3d.com/ScriptReference/Object.DontDestroyOnLoad.html) anywhere within your scripts.
 
 ## Ownership Rights
 You must own the rights to all the content within your submitted _Experience_ or they must comply with the conditions of the original content owner.
