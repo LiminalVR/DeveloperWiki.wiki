@@ -32,9 +32,9 @@ Be careful when using the VRAvatar, as moving the incorrect components can resul
 ### Moving Player
 * To move the player, move `VRAvatar`
 ### Adjust Height
-* To adjust the height of the player, you can move the `VRAvatar` or the `Head` (only Y Axis)
+* To adjust the height of the player, move the `VRAvatar` or the `Head` (Y-Axis only)
 ### Player-Facing Direction
-* Never adjust the head rotation. Instead, adjust the `VRAvatar` rotation to alter the player's facing direction. This is due to the controller needing to also face the same direction as the player.
+* Never adjust the `Head` rotation. Instead, adjust the `VRAvatar` rotation to alter the player's facing direction. This is due to the controller needing to also face the same direction as the player.
 
 ## Ending Your _Experience_
 * To end your _Experience_
