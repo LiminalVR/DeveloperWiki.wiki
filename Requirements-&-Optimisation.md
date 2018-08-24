@@ -41,6 +41,17 @@ Be careful when using the VRAvatar, as moving the incorrect components can resul
   1. Add `using Liminal.SDK.Core;`
   2. Then call `ExperienceApp.End();` to end your _Experience_
 
+### Liminal ScreenFader
+* We highly encourage all users to have some form of screen transition for the end of their _Experience_.
+* _Liminal_ supplies a screen fader with the _Liminal SDK_. This can be easily called from within your scripts.
+* To fade out at the end of your _Experience_:
+  1. Add `using Liminal.Core.Fader;`
+  2. Then call-
+
+      `var fader = ScreenFader.Instance;`
+
+      `fader.FadeTo(Color fadeColor, float fadeDuration);`
+
 ## Avoid / Do Not Use
 ### Programming Language
 * _Liminal SDK_ is intended for use with C# scripts. Scripts written in UnityScript/JavaScript and Boo are not supported.
@@ -106,20 +117,6 @@ We recommend for you to use the same [`Project Settings`](https://docs.unity3d.c
 
 **Alternatively, you can import out Project Settings and save some time.**
 > [Project Settings Files](https://drive.google.com/file/d/1L-niOtSX99G67HpxI7tHz8Wv_YNqaPz7/view?usp=sharing)
-
-## Ending Your Experience
-We highly encourage all users to have some form of screen transition for the end of their _Experience_.
-
-### Liminal ScreenFader
-* _Liminal_ supplies a screen fader with the _Liminal SDK_. This can be easily called from within your scripts.
-* To fade out at the end of your _Experience_:
-  1. Add `using Liminal.Core.Fader;`
-  2. Then call-
-
-      `var fader = ScreenFader.Instance;`
-
-      `fader.FadeTo(Color fadeColor, float fadeDuration);`
-
 
 ## Optimization
 **[Everything You Need to Know to Develop for Oculus Go](https://developer.oculus.com/blog/everything-you-need-to-know-to-develop-for-oculus-go/)** _by Oculus_ (20th April 2018)
