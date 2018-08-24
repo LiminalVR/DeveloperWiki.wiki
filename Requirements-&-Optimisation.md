@@ -11,7 +11,7 @@
 ## Calls You Cannot Make
 Do not call at any time:
 * [`Application.Quit()`](https://docs.unity3d.com/ScriptReference/Application.Quit.html)
-* ['SceneManager.LoadScene()'](https://docs.unity3d.com/ScriptReference/SceneManagement.SceneManager.LoadScene.html)
+* [`SceneManager.LoadScene()`](https://docs.unity3d.com/ScriptReference/SceneManagement.SceneManager.LoadScene.html)
 * Any that require a network connection.
 
 
