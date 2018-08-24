@@ -13,7 +13,7 @@
 * Do not make your _Experience_ framerate dependent, as [`Application.targetFrameRate`](https://docs.unity3d.com/ScriptReference/Application-targetFrameRate.html) does not work in VR. Build you _Experience_ to be independent of framerate.
 
 ## Graphics
-* _Experiences_ should support [Single Pass Rendering](https://docs.unity3d.com/Manual/SinglePassStereoRendering.html). Ensure that  
+* _Experiences_ must support [Single Pass Rendering](https://docs.unity3d.com/Manual/SinglePassStereoRendering.html). Ensure that  
   `Edit > Project Settings > Player > Android > XR Settings > Stereo Rendering Method` is set to `Single Pass (Preview)`
 
 ## Sound
@@ -37,7 +37,7 @@
 * Other examples include [`QualitySettings`](https://docs.unity3d.com/ScriptReference/QualitySettings.html), [`Graphics`](https://docs.unity3d.com/ScriptReference/Graphics.html) etc.
 
 ### Tags & Layers
-* Do not use [tags](https://docs.unity3d.com/Manual/Tags.html) or [layers](https://docs.unity3d.com/Manual/Layers.html), as these references are not carried through in a `limapp`.
+* Do not use [tags](https://docs.unity3d.com/Manual/Tags.html) or [layers](https://docs.unity3d.com/Manual/Layers.html), as these references are not carried through in a `limapp` and will returns null references.
 
 ### Unsupported Plugins
 * Plugins can be used as normal, but imported scripts must comply with these requirements in the same way as your own scripts. 
@@ -85,7 +85,7 @@ You must own the rights to all the content within your submitted _Experience_ or
 # Recommendations
 
 ## Project Settings
-We recommend you to use the same Project Settings as our platform to ensure your Experience would have the same result during internal testing and on our platform. 
+We recommend for you to use the same [`Project Settings`](https://docs.unity3d.com/Manual/comp-ManagerGroup.html) as our platform during internal testing to best replicate the final published `limapp`. Not doing so may result in performance or visual differences when the `limapp` is published.
 
 > [Project Settings Image](https://drive.google.com/open?id=1WPsjIDkVnUG_qcnG5HGQdv9PG-E64e5Y)
 
