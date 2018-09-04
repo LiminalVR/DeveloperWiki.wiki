@@ -27,7 +27,7 @@ WIKIDOC PDFONLY -->
   * This is a result of `UnityEngine.dll` not being included in the `.limapp` package. See [method requirements](https://github.com/LiminalVR/DeveloperWiki/wiki/Requirements-&-Optimisation#methods) for more details. 
 
 * `Cannot mark assets and scenes in one AssetBundle. AssetBundle name is "appscene".`
-  * A folder containing the specific script has been marked as an AssetBundle.
+  * A folder containing has been marked as an AssetBundle by mistake.
 
 * `ReflectionTypeLoadException: The classes in the module cannot be loaded:`
   * The limapp was built with an unsupported version of C#. We currently only support `Scripting Runtime version (.NET 3.5)`. We do not support `.NET 4.6`.
