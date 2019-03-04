@@ -50,15 +50,18 @@ It is now safe to import the _Liminal SDK_.
 The LiminalSDK use Unity Package Manager.
 > 1. Clone LiminalSDK from `https://github.com/LiminalVR/LiminalPlatformSDK.git` to the same directory as your Application
 > 3. Locate YourProjectName/Packages/manifest.json
-> 4. Include LiminalSDK by adding the package name and path to where you cloned it. Add `"com.liminal.sdk": "file:../../LiminalPlatformSDK/Unity/Liminal.SDK/Assets/Liminal",` ```../``` Goes back one directory from YourProjectName/Packages/. 
-> 3. Open the Unity Project
+> 4. Include LiminalSDK by adding the package name and path to where you cloned it. Add `"com.liminal.sdk": "file:../../LiminalPlatformSDK/Unity/Liminal.SDK/Assets/Liminal",`
+> 3. Open the Unity Project and the Liminal SDK will automatically be imported.
 
 Enter your Application ID:
 > 1. If you have not received an `Application Id`, [contact _Liminal_](https://github.com/LiminalVR/DeveloperWiki/wiki/Contact-&-Support)
 > 2. Open the `Liminal > BuildWindow > Publishing`
 > 3. Fill out the `"id"` field with your assigned id. Leave the `"version"` field set to `"1"` for now.
 
-### Step 4: Setup Application Scene
+### Step 4: Updating Liminal SDK
+Pull changes from `https://github.com/LiminalVR/LiminalPlatformSDK.git` to stay up to date.
+
+### Step 5: Setup Application Scene
 This process will set your scene as the target scene, reconfigure your camera and create an avatar for the player. 
 
 **Important:** The _Liminal SDK_ can only support one Unity scene. 
