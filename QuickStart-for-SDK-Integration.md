@@ -48,10 +48,9 @@ If you have any of the SDKs above:
 
 It is now safe to import the _Liminal SDK_. 
 The LiminalSDK use Unity Package Manager.
-> 1. Ensure the Unity Project you want to import the SDK is closed
-> 2. Locate yourprojectname/Packages/manifest.json
-> 3. Add `"com.liminal.sdk": "file:E:../../LiminalPlatformSDK/Unity/Liminal.SDK/Assets/Liminal",`
-> 4. Open the unity Project
+> 1. Locate yourprojectname/Packages/manifest.json
+> 2. Add `"com.liminal.sdk": "file:E:../../LiminalPlatformSDK/Unity/Liminal.SDK/Assets/Liminal",`
+> 3. Open the unity Project
 
 Enter your Application ID:
 > 1. If you have not received an `Application Id`, [contact _Liminal_](https://github.com/LiminalVR/DeveloperWiki/wiki/Contact-&-Support)
