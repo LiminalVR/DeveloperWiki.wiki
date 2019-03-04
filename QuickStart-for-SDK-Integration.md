@@ -37,6 +37,7 @@ Apply the following settings:
 The _Liminal SDK_ provides its own copies of the Oculus VR & Gear VR SDKs. Before importing the _Liminal SDK_, check that these SDKs are not already included in your project:
 > * OVR (Oculus)
 > * GVR (Google VR)
+> * Liminal
 
 If you have any of the SDKs above: 
 > 1. Close Unity
@@ -46,15 +47,15 @@ If you have any of the SDKs above:
 **Important:** You must close Unity, otherwise the SDKs will auto-generate again.
 
 It is now safe to import the _Liminal SDK_. 
-> 1. If you have a previous version of _Liminal SDK_ installed, remove it be deleting the _Liminal/SDK_ folder from your project.
-> 2. `Assets > Import Package > Custom Package...`
-> 3. Choose the `LiminalSDK.unitypackage` file (If you have not received this, please [contact _Liminal_](https://github.com/LiminalVR/DeveloperWiki/wiki/Contact-&-Support))
-> 4. Select `Open` and the `Import Unity Package` window will appear
-> 5. Click the `Import` button at the bottom of the window to import
+The LiminalSDK use Unity Package Manager.
+> 1. Ensure the Unity Project you want to import the SDK is closed
+> 2. Locate yourprojectname/Packages/manifest.json
+> 3. Add `"com.liminal.sdk": "file:E:../../LiminalPlatformSDK/Unity/Liminal.SDK/Assets/Liminal",`
+> 4. Open the unity Project
 
 Enter your Application ID:
 > 1. If you have not received an `Application Id`, [contact _Liminal_](https://github.com/LiminalVR/DeveloperWiki/wiki/Contact-&-Support)
-> 2. Open the file `Liminal/liminalapp.json/liminalapp.json`
+> 2. Open the `Liminal > BuildWindow > Publishing`
 > 3. Fill out the `"id"` field with your assigned id. Leave the `"version"` field set to `"1"` for now.
 
 <img src="images/liminalapp.png" height="80"/>
@@ -67,7 +68,7 @@ This process will set your scene as the target scene, reconfigure your camera an
 > 1. Open or create the desired scene and ensure it is saved.
 > 2. From the menu, select: 
 
-	Liminal > Setup App Scene
+	Liminal > BuildWindow > Setup App Scene
 
 **Important:** The main camera is now the GameObject named `VRAvatar > Head > CenterEye`. Remember to modify existing components and scripts to reference the correct eye and head GameObjects.
 
