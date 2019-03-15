@@ -52,7 +52,7 @@ It is now safe to import the _Liminal SDK_.
 The Liminal SDK use Unity Package Manager.
 > 1. Clone LiminalSDK from `https://github.com/LiminalVR/LiminalPlatformSDK.git` to the same directory as your Application
 > 3. Locate YourProjectName/Packages/manifest.json
-> 4. Include Liminal SDK by adding the package name and path to where you cloned it. Add `"com.liminal.sdk": "file:../../LiminalPlatformSDK/Unity/Liminal.SDK/Assets/Liminal",`
+> 4. Include Liminal SDK by adding the package name and path to where you cloned it. Add `"com.liminal.sdk": "file:../../LiminalPlatformSDK/Unity/Liminal.SDK/Assets/Liminal",` (at the top of the .json file)
 > 5. Open the Unity Project and the Liminal SDK will automatically be imported.
 > 6. Open Windows > Unity Package Manager and import Oculus (Android) 
 
