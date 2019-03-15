@@ -45,7 +45,6 @@ The _Liminal SDK_ provides its own copies of the Oculus VR & Gear VR SDKs. Befor
 If you have any of the SDKs above: 
 > 1. Close Unity
 > 2. Delete the SDK files from your project via your file browser. 
-> 3. Re-open Unity
 
 **Important:** You must close Unity, otherwise the SDKs will auto-generate again.
 
