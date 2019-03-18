@@ -104,20 +104,12 @@ The [`GazeInput.ActivationPolicy`](https://liminalvr.github.io/DeveloperWiki/SDK
 
 ## Building a Limapp Package
 
-To [submit your _Experience_](https://github.com/LiminalVR/DeveloperWiki/wiki/Submitting-Your-Experience) for publication, you will need to compile it into a `.limapp` package file.
+This process will generate a .limapp file of your scene.
 
 **Important:** Open the console log before building your _Experience_. The build process can take a while, so be patient. Once complete, the log will display that the limapp build process was successful.
 
-**Android Limapp:** (for running on device)
+From the Liminal Build Window:
+> 1. Select the platform
+> 2. Click Build.
 
-> 1. From the menu, select:
-
-	Liminal > Build > Build App (Android)
-
-**Standalone Limapp:** (for running in Unity Editor)
-
-> 1. Switch to the `Standalone Platform` through the [`Build Settings`](https://docs.unity3d.com/Manual/BuildSettings.html)
-> 1. From the menu, select:
-
-	Liminal > Build > Build App (Current Platform)
-
+**Important** If you not on the Platform you selected, all assets will have to be imported again to the platform, so this process will take a long time. It is advised to build for your current platform.
