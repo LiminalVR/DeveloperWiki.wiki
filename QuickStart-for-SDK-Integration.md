@@ -92,5 +92,5 @@ From the Liminal Build Window:
 
 **Important** If you not on the Platform you selected, all assets will have to be imported again to the platform, so this process will take a long time. It is advised to build for your current platform.
 
-### Quick Reccomendation
+### Quick Recommendation
 Unity Package Manager prefabs cannot be modified we highly recommend creating a prefab with our VRAvatar prefab to maintain the link as well as have your own custom changes.
