@@ -34,7 +34,7 @@ Apply the following settings:
 > 5. Set `Minimum API Level` to `Android 7.0 (‘Nougat’)`
 <img src="images/package_name.png" height="80"/>
 
-## Setting Up
+### Step 3: Setting Up
 
 The _Liminal SDK_ provides its own copies of the Oculus VR & Gear VR SDKs. Before importing the _Liminal SDK_, check that these SDKs are not already included in your project:
 
@@ -50,7 +50,7 @@ If you have any of the SDKs above:
 **Important:** You must close Unity, otherwise the SDKs will auto-generate again.
 
 <a name="importsdk"></a>
-### Importing the _Liminal SDK_
+### Step 4: Importing the _Liminal SDK_
 
 The Liminal SDK uses Unity Package Manager.
 
@@ -60,7 +60,7 @@ The Liminal SDK uses Unity Package Manager.
 > 4. Player Settings > Scripting Runtime Version `.NET 4.x Equivalent`
 > 5. Open Windows > Unity Package Manager and import Oculus (Android)
 
-### Updating the SDK
+#### Updating the SDK
 
 **Resolving**: This process may take a bit of time as it is downloading the package from git.
 
@@ -86,15 +86,8 @@ This process will generate a .limapp file of your scene.
 
 **Important:** Open the console log before building your _Experience_. The build process can take a while, so be patient. Once complete, the log will display that the limapp build process was successful.
 
-**Android Limapp:** (for running on device)
+From the Liminal Build Window:
+> 1. Select the platform
+> 2. Click Build.
 
-> 1. From the menu, select:
-
-	Liminal > Build > Build App (Android)
-
-**Standalone Limapp:** (for running in Unity Editor)
-
-> 1. Switch to the `Standalone Platform` through the [`Build Settings`](https://docs.unity3d.com/Manual/BuildSettings.html)
-> 1. From the menu, select:
-
-	Liminal > Build > Build App (Current Platform)
+**Important** If you not on the Platform you selected, all assets will have to be imported again to the platform, so this process will take a long time. It is advised to build for your current platform.
