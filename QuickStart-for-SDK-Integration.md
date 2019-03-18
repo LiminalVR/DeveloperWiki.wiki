@@ -4,8 +4,8 @@ WIKIDOC PDFONLY -->
 
 The _Liminal Platform_ runs _Experiences_ that are packaged using a custom file format called _.limapp_. Importing the [Liminal SDK](https://drive.google.com/file/d/1_buXWASQ0LY2DT_2kCux5zS-dZz038nf/view?usp=sharing) will allow you to setup your project and export it as a limapp.
 
-### Programs
-Unity 2018.3.8f1
+### Supported Unity Versions
+> Unity 2018.3.8f1
 
 ### Step 1: Create a New Project
 Open Unity and create a new project. 
@@ -34,35 +34,39 @@ Apply the following settings:
 > 5. Set `Minimum API Level` to `Android 7.0 (‘Nougat’)`
 <img src="images/package_name.png" height="80"/>
 
-<a name="importsdk"></a>
-### Step 3: Importing the _Liminal SDK_
+## Setting Up
 
 The _Liminal SDK_ provides its own copies of the Oculus VR & Gear VR SDKs. Before importing the _Liminal SDK_, check that these SDKs are not already included in your project:
-> * OVR (Oculus)
-> * GVR (Google VR)
-> * Liminal
+
+> - OVR (Oculus)
+> - GVR (Google VR)
+> - Liminal
 
 If you have any of the SDKs above: 
+
 > 1. Close Unity
 > 2. Delete the SDK files from your project via your file browser. 
 
 **Important:** You must close Unity, otherwise the SDKs will auto-generate again.
 
-It is now safe to import the _Liminal SDK_. 
-The Liminal SDK use Unity Package Manager.
-> 1. Clone LiminalSDK from `https://github.com/LiminalVR/LiminalPlatformSDK.git` to the same directory as your Application
-> 3. Locate YourProjectName/Packages/manifest.json
-> 4. Include Liminal SDK by adding the package name and path to where you cloned it. Add `"com.liminal.sdk": "file:../../LiminalPlatformSDK/Unity/Liminal.SDK/Assets/Liminal",` (at the top of the .json file)
-> 5. Open the Unity Project and the Liminal SDK will automatically be imported.
-> 6. Open Windows > Unity Package Manager and import Oculus (Android) 
+<a name="importsdk"></a>
+### Importing the _Liminal SDK_
 
-Enter your Application ID:
-> 1. If you have not received an `Application Id`, [contact _Liminal_](https://github.com/LiminalVR/DeveloperWiki/wiki/Contact-&-Support)
-> 2. Open the `Liminal > BuildWindow > Publishing`
-> 3. Fill out the `"id"` field with your assigned id. Leave the `"version"` field set to `"1"` for now.
+The Liminal SDK uses Unity Package Manager.
 
-### Step 4: Updating Liminal SDK
-Pull changes from `https://github.com/LiminalVR/LiminalPlatformSDK.git` to stay up to date.
+> 1. Locate YourProjectName/Packages/manifest.json
+> 2. Include Liminal SDK by adding the package name and git path. At the top, add `"com.liminal.sdk": "https://github.com/LiminalVR/Liminal-SDK-Unity-Package.git",`
+> 3. Open the Unity Project and the Liminal SDK will automatically be imported.
+> 4. Player Settings > Scripting Runtime Version `.NET 4.x Equivalent`
+> 5. Open Windows > Unity Package Manager and import Oculus (Android)
+
+### Updating the SDK
+
+**Resolving**: This process may take a bit of time as it is downloading the package from git.
+
+From Unity Editor toolbars:
+
+> `Liminal > Update Package`
 
 ### Step 5: Setup Application Scene
 This process will set your scene as the target scene, reconfigure your camera and create an avatar for the player. 
