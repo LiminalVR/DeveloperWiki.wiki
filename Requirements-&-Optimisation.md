@@ -1,7 +1,7 @@
 # Requirements
 
 ## Supported Unity and .NET Versions
-* The only version of Unity we currently support is [2017.2.0p4](https://unity3d.com/unity/qa/patch-releases/2017.2.0p4)
+* The only version of Unity we currently support is [2019.1.10f1](https://unity3d.com/unity/whats-new/2019.1.10)
 * The only [Scripting Runtime](https://docs.unity3d.com/Manual/ScriptingRuntimeUpgrade.html) we currently support is _.NET 3.5_ running on _Mono_ as the Scripting Backend.
 
 ## Programming Language
