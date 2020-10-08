@@ -2,7 +2,7 @@
 
 ## Supported Unity and .NET Versions
 * The only version of Unity we currently support is [2019.1.10f1](https://unity3d.com/unity/whats-new/2019.1.10)
-* The only [Scripting Runtime](https://docs.unity3d.com/Manual/ScriptingRuntimeUpgrade.html) we currently support is _.NET 3.5_ running on _Mono_ as the Scripting Backend.
+* The only [Scripting Runtime](https://docs.unity3d.com/Manual/ScriptingRuntimeUpgrade.html) we currently support is _.NET 4.x_ running on _Mono_ as the Scripting Backend.
 
 ## Programming Language
 * _Liminal SDK_ is intended for use with C# scripts. Scripts written in UnityScript/JavaScript and Boo are not supported.
